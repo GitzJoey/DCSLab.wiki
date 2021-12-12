@@ -11,12 +11,32 @@
 # Required Service
 * MariaDB/MySQL
   * MariaDB 10.6  
-    * Adding a Repo  
+    * Installations  
+      Adding a Repo  
       ```
        $ curl -LsS -O https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
        $ bash mariadb_repo_setup --mariadb-server-version=10.6
       ```
       Repo will be added in `/etc/yum.repos.d/mariadb.repo`
+
+      Reset repo and install
+      ```
+       $ dnf module reset mariadb -y
+       $ dnf install MariaDB-server MariaDB-client MariaDB-backup
+      ```
+      
+      Enable and Start the MariaDB services
+      ```
+       $ systemctl enable --now mariadb
+       $ systemctl status mariadb
+      ```
+      MariaDB status should be `Active`
+    * Setup  
+      Start secure installations
+      ```
+       $ mariadb-secure-installation
+      ```
+
 * Apache (httpd)  
   * Installation  
     `$ dnf install httpd`
