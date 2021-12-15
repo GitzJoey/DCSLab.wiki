@@ -14,8 +14,8 @@
 		"pathMappings": [
 			{
 				// Start 
-				"url": "http://localhost:8000",
-				"path": "${workspaceFolder}/resources"
+				"url": "webpack:///resources/js/start",
+				"path": "${workspaceFolder}/resources/js/start"
 			},
 			{
 				// Midone
