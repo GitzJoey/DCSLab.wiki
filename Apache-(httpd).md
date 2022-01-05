@@ -23,3 +23,9 @@ $ php artisan app:install
 $ chown -R apache:apache bootstrap/
 $ chown -R apache:apache storage/
 ```
+
+# SELinux - allow httpd to write content in storage folder
+```
+$ cd /var/www/html/DCSLab
+$ chcon -R -t httpd_sys_rw_content_t storage/
+```
