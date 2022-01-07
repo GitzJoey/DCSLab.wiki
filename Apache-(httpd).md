@@ -45,27 +45,3 @@ vhost.conf
        </Directory>
 </VirtualHost>
 ```
-
-# Hosting multiple laravel project using directory
-```
-$ touch /etc/httpd/conf.d/directories.conf
-```
-
-setup directory
-```
-Alias /project1 /var/www/html/project1/public
-Alias /project2 /var/www/html/project2/public
-
-<Directory /var/www/html/project1>
-   AllowOverride All
-</Directory>
-
-<Directory /var/www/html/project2>
-   AllowOverride All
-</Directory>
-```
-
-setup the .htaccess in public folder
-```
-RewriteBase /project1/
-```
