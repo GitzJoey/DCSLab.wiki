@@ -42,3 +42,5 @@
   ```
    MariaDB [(none)] > SHOW GRANTS FOR 'user1'@localhost;
   ```
+
+# Set Require SSL for root
