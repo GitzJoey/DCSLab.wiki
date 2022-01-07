@@ -29,3 +29,19 @@ $ chown -R apache:apache storage/
 $ cd /var/www/html/DCSLab
 $ chcon -R -t httpd_sys_rw_content_t storage/
 ```
+
+# Hosting laravel in virtual host
+```
+$ touch /etc/httpd/conf.d/vhost.conf
+```
+vhost.conf
+```
+<VirtualHost *:80>
+       ServerName dcslab.dev
+       DocumentRoot /var/www/html/DCSLab/public
+
+       <Directory /var/www/html/DCSLab>
+              AllowOverride All
+       </Directory>
+</VirtualHost>
+```
