@@ -46,8 +46,19 @@ vhost.conf
 </VirtualHost>
 ```
 
-# Create HTTPS using Let's Encrypt CA
+# Create HTTPS using Let's Encrypt
 ```
 $ dnf install python3-certbot-apache -y
 $ certbot --apache -d dcslab.duckdns.org
+```
+For renewal 
+```
+$ certbot renew --apache
+```
+Create a cron job for auto renewal
+```
+$ crontab -e
+
+add
+0 1 1 */2 * root certbot -q renew --apache
 ```
