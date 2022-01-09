@@ -49,4 +49,5 @@ vhost.conf
 # Create HTTPS using Let's Encrypt CA
 ```
 $ dnf install python3-certbot-apache -y
+$ certbot --apache -d dcslab.duckdns.org
 ```
