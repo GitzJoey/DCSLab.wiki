@@ -45,3 +45,25 @@ vhost.conf
        </Directory>
 </VirtualHost>
 ```
+
+# Create HTTPS 
+```
+mkdir /etc/httpd/certs
+cd /etc/httpd/certs
+openssl req -new -newkey rsa:4096 -x509 -sha256 -days 365 -nodes -out apache-certificate.crt -keyout apache.key
+```
+create the https virtual hosts
+```
+<VirtualHost *:443>
+       ServerName dcslab.dev
+       DocumentRoot /var/www/html/DCSLab/public
+
+       <Directory /var/www/html/DCSLab>
+              AllowOverride All
+       </Directory>
+       
+       SSLEngine on
+       SSLCertificateFile /etc/httpd/certs/apache-certificate.crt
+       SSLCertificateKeyFile /etc/httpd/certs/apache.key
+</VirtualHost>
+```
