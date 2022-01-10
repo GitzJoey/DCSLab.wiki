@@ -1,4 +1,4 @@
-This project prefer to use Linux as Operating System.
+This project prefer to use Linux as Operating System, specifically RedHat flavored distros. 
 
 # Recommended  
   Rocky Linux 8.5  
