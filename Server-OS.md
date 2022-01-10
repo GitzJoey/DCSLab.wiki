@@ -1,6 +1,9 @@
-* Rocky Linux 8.5  
+# Recommended  
+  Rocky Linux 8.5  
   [Download](https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.5-x86_64-dvd1.iso)
-* Oracle Linux 8  
+
+# Optional  
+  * Oracle Linux 8  
   For Oracle Cloud Infrastructure
-* CentOS Stream 8  
+  * CentOS Stream 8  
   [Download](http://isoredirect.centos.org/centos/8/isos/x86_64/)
