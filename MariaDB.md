@@ -28,10 +28,12 @@
   ```
 
 # Create Non Root User
-  Create User
+  Login to mysql
   ```
    $ mysql -u root -p
-   
+  ```
+  Create schema, user, and privileges
+  ```
    MariaDB [(none)] > CREATE DATABASE 'DCSLab';
    MariaDB [(none)] > SELECT password('password1');
    MariaDB [(none)] > CREATE USER 'user1'@localhost IDENTIFIED BY '*2470C0C06DEE42FD1618BB99005ADCA2EC9D1E19';
