@@ -89,3 +89,10 @@ Restart MariaDB
   ```
   $ systemctl restart mysqld
   ```
+Check SSL is enabled
+  ```
+  $ mysql -u root
+  
+  MariaDB [(none)] > SHOW VARIABLES LIKE '%ssl%';
+  MariaDB [(none)] > STATUS;
+  ```
