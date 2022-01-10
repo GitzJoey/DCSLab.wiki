@@ -70,3 +70,22 @@ Verify Cert
   ```
   $ openssl verify -CAfile ca-cert.pem server-cert.pem client-cert.pem
   ```
+edit server.conf
+  ```
+  $ cd /etc/my.cnf.d/server.conf
+  
+  [mysqld]
+  ssl-ca=/etc/mysql/ssl/ca-cert.pem
+  ssl-cert=/etc/mysql/ssl/server-cert.pem
+  ssl-key=/etc/mysql/ssl/server-key.pem
+  tls_version = TLSv1.2,TLSv1.3
+
+  ```
+Change ownership to mysql
+  ```
+  $ chown -Rv mysql:root /etc/mariadb_ssl
+  ```
+Restart MariaDB
+  ```
+  $ systemctl restart mysqld
+  ```
