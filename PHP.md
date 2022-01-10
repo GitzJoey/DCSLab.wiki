@@ -7,5 +7,5 @@ Recommended to use a stable version.
     ```
   * Install
     ```
-     $ dnf install php php-cli php-common php-gd php-gmp
+    $ dnf install php php-cli php-common php-gd php-gmp
     ```
