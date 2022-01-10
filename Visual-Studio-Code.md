@@ -1,9 +1,11 @@
 # Firefox JS Debugger
-* Requirement  
-  [Debugger for Firefox](https://marketplace.visualstudio.com/items?itemName=firefox-devtools.vscode-firefox-debug)
+  The JavaScript Debugger enables you to step through JavaScript code and examine or modify its state to help track down bugs.
 
-* Launch Configurations
-  ```
+  * Requirement  
+    [Debugger for Firefox](https://marketplace.visualstudio.com/items?itemName=firefox-devtools.vscode-firefox-debug)
+
+  * Launch Configurations
+    ```
 	{
 		"name": "Firefox JS Debugger",
 		"type": "firefox",
@@ -35,4 +37,4 @@
 			}
 		}
 	},
-  ```
+    ```
