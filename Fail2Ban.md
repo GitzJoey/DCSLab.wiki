@@ -19,3 +19,7 @@ This wiki only cover fail2ban filter that used by this projects
   * MariaDB auth syslog  
     If your MariaDB is logging into /var/log/messages (search keyword is 'mariadbd')  
     you can modify mysql-auth filter and change the regex by removing the '^' at the start of the regex
+  * MariaDB Aborted connection regex
+    ```
+    %(__prefix_line)s(?:(?:\d{6}|\d{4}-\d{2}-\d{2})[ T]\s?\d{1,2}:\d{2}:\d{2} )?(?:\d+ )?\[\w+\] (?:\[[^\]]+\] )*Aborted connection.*?host: '<HOST>'
+    ```
