@@ -1,34 +1,42 @@
-# Setup
+The Apache HTTP Server Project is an effort to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows.  
 
-# Project Deployment
-```
-$ cd /var/www/html
-$ git clone http://github.com/GitzJoey/DCSLab.git DCSLab
-$ composer install
-```
+Why not NGINX? the goal of this tutorial is just to cater the most default settings to run a laravel apps in webservice, hence Apache is recommended based on the availability in linux distros  
 
-# Setup .env File
-```
-$ cp .env.production .env
-$ nano .env
-```
+This projects is using Apache 2.4 or latest
 
-# Run Installation
-```
-$ php artisan app:install
-```
+# Check apache/httpd
+  * Make sure its already installed properly
 
-# Set shared folder to apache
-```
-$ chown -R apache:apache bootstrap/
-$ chown -R apache:apache storage/
-```
+  * Additional 
 
-# SELinux - allow httpd to write content in storage folder
-```
-$ cd /var/www/html/DCSLab
-$ chcon -R -t httpd_sys_rw_content_t storage/
-```
+# Setup the project
+  * Project deployment
+    ```
+    $ cd /var/www/html
+    $ git clone http://github.com/GitzJoey/DCSLab.git DCSLab
+    $ composer install
+    ```
+  * Setup .env file
+    ```
+    $ cp .env.production .env
+    $ nano .env
+    ```
+  * Run installation script
+    ```
+    $ php artisan app:install
+    ```
+  * Set shared folder to apache
+    ```
+    $ chown -R apache:apache bootstrap/
+    $ chown -R apache:apache storage/
+    ```
+  * SELinux
+    By default SELinux is in enforcing mode, to allow apache to write content in storage folder  
+    without sacrificing the whole SELinux
+    ```
+    $ cd /var/www/html/DCSLab
+    $ chcon -R -t httpd_sys_rw_content_t storage/
+    ```
 
 # Hosting laravel in virtual host
 ```
