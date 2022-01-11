@@ -10,10 +10,15 @@ This wiki only cover fail2ban filter that used by this projects
   * PHP related
     php-url-fopen
 
-# 3rd Party filters
+# Optional 3rd party filters
   This are the list of 3rd party filters that good to have
   * webexploits  
-    [Github](https://github.com/mitchellkrogza/Fail2Ban.WebExploits)
+    [Github](https://github.com/mitchellkrogza/Fail2Ban.WebExploits)  
+
+    Additional regex can be added
+    ```
+    ^<HOST> -.*(GET).*(python-requests/2.26.0)
+    ```
 
 # DIY filters
   * MariaDB auth syslog  
