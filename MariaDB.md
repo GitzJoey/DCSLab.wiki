@@ -46,7 +46,6 @@ This project is using version 10.6 or Latest
     MariaDB [(none)] > SHOW GRANTS FOR 'user1'@localhost;
     ```
 # Set require SSL for MariaDB
-  If you have user with host '%'.  
   * Create directory to store the MariaDB SSL .pem file
     ```
     $ mkdir /etc/mariadb_ssl/
@@ -85,7 +84,6 @@ This project is using version 10.6 or Latest
       ssl-ca=/etc/mysql/mariadb_ssl/ca-cert.pem
       ssl-cert=/etc/mariadb_ssl/client-cert.pem
       ssl-key=/etc/mariadb_ssl/client-key.pem
-
       ```
   * Change the file owner to mysql
     ```
@@ -95,3 +93,27 @@ This project is using version 10.6 or Latest
     ```
     $ systemctl restart mysqld
     ```
+  * Check the SSL is configured properly
+    ```
+    MariaDB [(none)] > SHOW VARIABLES LIKE'%ssl%';
+    ```
+# Set require SSL to user
+  * For new user
+    ```
+
+    ```
+  * For existing user
+    ```
+
+    ```  
+# Client setup
+  We're using [DBeaver](https://dbeaver.io/) as sample  
+  Make sure upon create connection check the _Use SSL_ in _SSL_ tab
+  * Require cert file
+    * ca-cert.pem
+    * client-cert.pem
+    * client-key.pem
+  * Advanced 
+    * Require SSL (checked)
+    * Verify server certificate (unchecked)
+    * Allow public key retrieval (unchecked)
