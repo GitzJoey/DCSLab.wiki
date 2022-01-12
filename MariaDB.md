@@ -45,7 +45,7 @@ This project is using version 10.6 or Latest
     ```
     MariaDB [(none)] > SHOW GRANTS FOR 'user1'@localhost;
     ```
-# Set require SSL for user
+# Set require SSL for MariaDB
   If you have user with host '%'.  
   * Create directory to store the MariaDB SSL .pem file
     ```
@@ -57,17 +57,41 @@ This project is using version 10.6 or Latest
     $ openssl genrsa 4096 > ca-key.pem
     $ openssl req -new -x509 -nodes -days 365000 -key ca-key.pem -out ca-cert.pem
     ```
-  * Creating the SSL Certificates
+  * Creating the SSL Certificates  
     **Upon filling up the form, make sure the _Common Name_ value is unique.**
     ```
     $ openssl req -newkey rsa:2048 -days 365000 -nodes -keyout server-key.pem -out server-req.pem
     $ openssl x509 -req -in server-req.pem -days 365000 -CA ca-cert.pem -CAkey ca-key.pem -set_serial 01 -out server-cert.pem
     ```
-  * Create the Client Certificate
+  * Create the Client Certificate  
     **Upon filling up the form, make sure the _Common Name_ value is unique.**
     ```
     $ openssl req -newkey rsa:2048 -days 365000 -nodes -keyout client-key.pem -out client-req.pem
     $ openssl rsa -in client-key.pem -out client-key.pem
     $ openssl x509 -req -in client-req.pem -days 365000 -CA ca-cert.pem -CAkey ca-key.pem -set_serial 01 -out client-cert.pem
     ```
-    
+  * Adding the certificates to the MariaDB server
+    There's 2 part of MariaDB section that required to be configure
+    * **[server]** section
+      ```
+      ssl-ca=/etc/mariadb_ssl/ca-cert.pem
+      ssl-cert=/etc/mariadb_ssl/server-cert.pem
+      ssl-key=/etc/mariadb_ssl/server-key.pem
+
+      tls_version=TLSv1.2,TLSv1.3
+      ```
+    * **[client]** section
+      ```
+      ssl-ca=/etc/mysql/mariadb_ssl/ca-cert.pem
+      ssl-cert=/etc/mariadb_ssl/client-cert.pem
+      ssl-key=/etc/mariadb_ssl/client-key.pem
+
+      ```
+  * Change the file owner to mysql
+    ```
+    $ chown -R mysql:root /etc/mariadb_ssl/
+    ```
+  * Apply the changes
+    ```
+    $ systemctl restart mysqld
+    ```
