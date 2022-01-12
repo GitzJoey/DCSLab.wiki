@@ -27,6 +27,16 @@ This project is using version 10.6 or Latest
     ```
     $ mariadb-secure-installation
     ```
+# Some settings for server.cnf
+  ```
+  [mysqld]
+  # For accessing MariaDB from internet
+  skip-networking=0    
+  skip-bind-address
+
+  # For low spec VPS
+  performance_schema=off
+  ```
 
 # Create non root user
   * Login local to mysql
@@ -98,14 +108,19 @@ This project is using version 10.6 or Latest
     MariaDB [(none)] > SHOW VARIABLES LIKE'%ssl%';
     ```
 # Set require SSL to user
+  Specially for user with '%' host
   * For new user
     ```
-
+    MariaDB [(none)] > 
     ```
   * For existing user
     ```
-
+    MariaDB [(none)] > GRANT ALL PRIVILEGES ON dcslab.* TO 'gitzjoey'@'%' IDENTIFIED BY 'password' REQUIRE SSL;
     ```  
+  * Check user configuration 
+    ```
+    MariaDB [(none)] > show create user 'user1';
+    ```
 # Client setup
   We're using [DBeaver](https://dbeaver.io/) as sample  
   Make sure upon create connection check the _Use SSL_ in _SSL_ tab
