@@ -7,11 +7,13 @@ This project is using version 10.6 or Latest
     $ curl -LsS -O https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
     $ bash mariadb_repo_setup --mariadb-server-version=10.6
     ```
-    Repo will be added in `/etc/yum.repos.d/mariadb.repo`
+    Check the repo, it will be added in `/etc/yum.repos.d/mariadb.repo`
+  * Reset the repo  
+    This to refresh the repo list
     ```
     $ dnf module reset mariadb -y
     ```
-    Reset the repo
+    
   * Install
     ```
     $ dnf install MariaDB-server MariaDB-client MariaDB-backup
