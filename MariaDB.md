@@ -133,7 +133,7 @@ This project is using version 10.6 or Latest
     * Verify server certificate (unchecked)
     * Allow public key retrieval (unchecked)
 
-$ In server 
+# In server client
   ```
   $ mysql -u SSL_USER -–ssl-ca=/etc/mariadb_ssl/ca-cert.pem -–ssl-cert=/etc/mariadb_ssl/client-cert.pem -–ssl-key=/etc/mariadb_ssl/client-key.pem 
   ```
