@@ -19,3 +19,12 @@ Recommended to use a stable version.
     ```
     $ php -v
     ```
+# Update to next version
+  * List available remi repo
+    ```
+    $ dnf module list php
+    ```
+  * Enable the repo
+    ```
+    $
+    ```
