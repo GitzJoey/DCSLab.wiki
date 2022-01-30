@@ -4,9 +4,11 @@ Why not NGINX? the goal of this tutorial is just to cater the most default setti
 
 This projects is using Apache 2.4 or latest
 
-# Check apache/httpd
-  * Make sure its already installed properly
-
+# Install apache/httpd
+  * Install
+    ```
+    $ dnf install httpd mod_ssl
+    ```
   * Additional 
 
 # Setup the project
