@@ -45,10 +45,9 @@ This project is using version 10.6 or Latest
     ```
   * Create schema, user, and privileges
     ```
-    MariaDB [(none)] > CREATE DATABASE 'DCSLab';
-    MariaDB [(none)] > SELECT password('password1');
-    MariaDB [(none)] > CREATE USER 'user1'@localhost IDENTIFIED BY '*2470C0C06DEE42FD1618BB99005ADCA2EC9D1E19';
-    MariaDB [(none)] > GRANT ALL PRIVILEGES ON 'DCSLab'.* TO 'user1'@localhost;
+    MariaDB [(none)] > CREATE DATABASE dcslab;
+    MariaDB [(none)] > CREATE USER 'user1'@localhost IDENTIFIED BY 'password';
+    MariaDB [(none)] > GRANT ALL PRIVILEGES ON dcslab.* TO 'user1'@localhost;
     MariaDB [(none)] > FLUSH PRIVILEGES;
     ```
   * Verify user
