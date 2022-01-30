@@ -2,7 +2,15 @@ Redis is an in-memory data structure store, used as a distributed, in-memory key
 This project is dependent with Redis on the caching
 
 # Installation  
-  
+  * Make sure using latest Redis
+    ```
+    $ dnf module list redis
+    $ dnf module enable redis:6
+    ```
+  * Install
+    ```
+    $ dnf install redis
+    ```
 # Permission  
   By default, SELinux does not allow Apache to make socket connections. To solve it, should run the following command first: 
   ```
