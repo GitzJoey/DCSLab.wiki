@@ -74,7 +74,7 @@ This projects is using Apache 2.4 or latest
     add
     0 1 1 */2 * root certbot -q renew --apache
     ```
-* After Deployment
+# After Deployment
   * Optimize Laravel with cache
     ```
     $ sudo -u apache php artisan config:cache
