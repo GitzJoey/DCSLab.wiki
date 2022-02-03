@@ -41,34 +41,43 @@ This projects is using Apache 2.4 or latest
     ```
 
 # Hosting laravel in virtual host
-```
-$ touch /etc/httpd/conf.d/vhost.conf
-```
-vhost.conf
-```
-<VirtualHost *:80>
+  ```
+  $ touch /etc/httpd/conf.d/vhost.conf
+  ```
+  
+  vhost.conf
+  ```
+  <VirtualHost *:80>
        ServerName dcslab.dev
        DocumentRoot /var/www/html/DCSLab/public
 
        <Directory /var/www/html/DCSLab>
               AllowOverride All
        </Directory>
-</VirtualHost>
-```
+  </VirtualHost>
+  ```
 
 # Create HTTPS using Let's Encrypt
-```
-$ dnf install python3-certbot-apache -y
-$ certbot --apache -d dcslab.duckdns.org
-```
-For renewal 
-```
-$ certbot renew --apache
-```
-Create a cron job for auto renewal
-```
-$ crontab -e
+  * Install
+    ```
+    $ dnf install python3-certbot-apache -y
+    $ certbot --apache -d dcslab.duckdns.org
+    ```
+  * For renewal 
+    ```
+    $ certbot renew --apache
+    ```
+  * Create a cron job for auto renewal
+    ```
+    $ crontab -e
 
-add
-0 1 1 */2 * root certbot -q renew --apache
-```
+    add
+    0 1 1 */2 * root certbot -q renew --apache
+    ```
+* After Deployment
+  * Optimize Laravel with cache
+    ```
+    $ sudo -u apache php artisan config:cache
+    $ sudo -u apache php artisan route:cache
+    $ sudo -u apache php artisan view:cache
+    ```
