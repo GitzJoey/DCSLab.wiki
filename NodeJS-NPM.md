@@ -8,5 +8,9 @@
   * Install
     ```
     $ dnf install nodejs
-
+    ```
+  * Verify
+    ```
+    $ node --version
+    $ npm --version
     ```
