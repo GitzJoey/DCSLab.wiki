@@ -32,7 +32,7 @@ This projects is using Apache 2.4 or latest
     $ chown -R apache:apache bootstrap/
     $ chown -R apache:apache storage/
     ```
-  * SELinux
+  * SELinux  
     By default SELinux is in enforcing mode, to allow apache to write content in storage folder  
     without sacrificing the whole SELinux
     ```
