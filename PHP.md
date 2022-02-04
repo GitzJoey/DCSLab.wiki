@@ -26,5 +26,6 @@ Recommended to use a stable version.
     ```
   * Enable the repo
     ```
-    $
+    $ dnf module reset php
+    $ dnf module enable php:remi-8.1
     ```
