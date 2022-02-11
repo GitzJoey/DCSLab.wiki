@@ -37,6 +37,8 @@ This project is using version 10.6 or Latest
   # For low spec VPS
   performance_schema=off
   ```
+  Don't Forget To Restart MySql Service  
+  systemctl restart mysqld  
 
 # Create non root user
   * Login local to mysql
