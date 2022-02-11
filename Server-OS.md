@@ -11,12 +11,16 @@ This project prefer to use Linux as Operating System, specifically RedHat flavor
   [Download](http://isoredirect.centos.org/centos/8/isos/x86_64/)
 
 # Command List
-  * nmtui  
-  (Network Manager TUI)  
-  * nmcli device status  
-  * systemctl restart NetworkManager  
-  * dnf update -y  
-  * ls -al  
+  * Network Manager TUI  
+    nmtui    
+  * Check Network Device Information  
+    nmcli device status  
+  * Restart Network Service  
+    systemctl restart NetworkManager  
+  * Download & Install System Update  
+    dnf update -y  
+  * List All Files  
+    ls -al  
   * Firewall Setting  
     firewall-cmd --zone=public --add-service=mysql --permanent  
     firewall-cmd --reload  
