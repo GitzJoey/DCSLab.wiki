@@ -21,6 +21,8 @@ This project prefer to use Linux as Operating System, specifically RedHat flavor
     dnf update -y  
   * List All Files  
     ls -al  
+  * Show Content Of MariaDB Repo 
+    cat /etc/yum.repos.d/mariadb.repo
   * Firewall Setting  
     firewall-cmd --zone=public --add-service=mysql --permanent  
     firewall-cmd --reload  
