@@ -17,3 +17,7 @@ This project prefer to use Linux as Operating System, specifically RedHat flavor
   * systemctl restart NetworkManager  
   * dnf update -y  
   * ls -al  
+  * Firewall Setting  
+    firewall-cmd --zone=public --add-service=mysql --permanent  
+    firewall-cmd --reload  
+    firewall-cmd --list-all  
