@@ -37,8 +37,13 @@ This project is using version 10.6 or Latest
   # For low spec VPS
   performance_schema=off
   ```
-  Don't Forget To Restart MySql Service  
-  systemctl restart mysqld  
+# Firewall Setting (Optional)
+  If u want to access mysql remotely
+  ```
+  firewall-cmd --zone=public --add-service=mysql --permanent
+  firewall-cmd --reload
+  firewall-cmd --list-all
+  ```
 
 # Create non root user
   * Login local to mysql
