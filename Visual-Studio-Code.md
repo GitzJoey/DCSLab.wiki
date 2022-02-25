@@ -51,6 +51,7 @@
   * [PHP Debug](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug)
   * [PHP Namespace Resolver](https://marketplace.visualstudio.com/items?itemName=MehediDracula.php-namespace-resolver)
   * [Vue Language Features (Volar)](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar)
+  * [#region folding for VS Code](https://marketplace.visualstudio.com/items?itemName=maptz.regionfolder)
 
   Optional :
   * [Thunder Client](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client)
