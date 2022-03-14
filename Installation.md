@@ -1,7 +1,7 @@
 # Backend Workflow
 Here is our backend workflow...
 
-![DCSLab Workflow](https://serving.photos.photobox.com/41651305c562a5fb6e3ef2a6b7b9e770fbd80bcff8db7baa3cf8368b4e21cbaae05d0236.jpg)
+![DCSLab Workflow](https://user-images.githubusercontent.com/80502098/158239616-00871438-5abc-40a5-b3d8-08c69aeed85d.png)
 
 # Requirement (Windows)
   * Download & Install Git, Tortoise Git
