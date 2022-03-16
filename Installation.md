@@ -1,7 +1,6 @@
 # Backend Workflow
 Here is our backend workflow...
-
-![DCSLab Workflow](https://user-images.githubusercontent.com/80502098/158239616-00871438-5abc-40a5-b3d8-08c69aeed85d.png)
+![Konsep MVC + Filenya](https://user-images.githubusercontent.com/80502098/158575616-314737ab-4299-4614-9eb3-3d86e32c1245.png)
 
 # Requirement (Windows)
   * Download & Install Git, Tortoise Git
