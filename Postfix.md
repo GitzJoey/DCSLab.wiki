@@ -22,16 +22,20 @@ Postfix is a free and open-source mail transfer agent (MTA) that routes and deli
     ```
   * Edit the configuration file
     ```
-    sudo tee -a /etc/postfix/main.cf > /dev/null <<EOF
+    nano /etc/postfix/main.cf
 
     myhostname = $(hostname -f)
     myorigin = \$myhostname
-    inet_interfaces = all
-    inet_protocols = all
+    inet interfaces = all
+    inet protocols = all
     mydestination = \$myhostname, localhost
     mynetworks = 192.168.1.0/24, 127.0.0.0/8 10.0.0.0/24
-    home_mailbox = mail/
-    EOF
+        
+    ```
+  * Restart
+    ```
+    $ systemctl enable postfix.service
+    $ systemctl start postfix.service
     ```
 # Testing
   * Install the mailx email client
