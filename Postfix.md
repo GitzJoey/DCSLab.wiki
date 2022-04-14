@@ -27,7 +27,7 @@ Postfix is a free and open-source mail transfer agent (MTA) that routes and deli
     myhostname = $(hostname -f)
     myorigin = \$myhostname
     inet interfaces = all
-    inet protocols = all
+    inet protocols = ipv4
     mydestination = \$myhostname, localhost
     mynetworks = 192.168.1.0/24, 127.0.0.0/8 10.0.0.0/24
         
