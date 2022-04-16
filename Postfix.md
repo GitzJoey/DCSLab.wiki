@@ -53,3 +53,25 @@ Postfix is a free and open-source mail transfer agent (MTA) that routes and deli
     $ mailq
     $ tail -f /var/log/maillog
     ```
+# Using SMTP Relay with sendinblue.com
+  * Edit main.cf
+    ```
+    $ nano /etc/postfix/main.cf
+    
+    relayhost = [smtp-relay.sendinblue.com]:587
+    
+    # outbound relay configurations
+    smtp_sasl_auth_enable = yes
+    smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd
+    smtp_sasl_security_options = noanonymous
+    smtp_tls_security_level = may
+    header_size_limit = 4096000
+
+    $ nano /etc/postfix/sasl_passwd
+
+    [smtp-relay.sendinblue.com]:587      smtp_username:smtp_password
+    
+    $ postmap /etc/postfix/sasl_passwd
+    $ systemctl restart postfix
+    $ chmod 0600 /etc/postfix/sasl_passwd /etc/postfix/sasl_passwd.db
+    ```
