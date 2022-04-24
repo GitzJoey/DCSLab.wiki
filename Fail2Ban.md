@@ -15,7 +15,7 @@ This wiki only cover fail2ban filter that used by this projects
   * webexploits  
     [Github](https://github.com/mitchellkrogza/Fail2Ban.WebExploits)  
 
-    Additional regex can be added
+  * Additional regex can be added
     ```
     ^<HOST> -.*(GET).*(python-requests/2.26.0)
     ```
