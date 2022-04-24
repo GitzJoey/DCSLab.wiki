@@ -11,6 +11,13 @@ This project is dependent with Redis on the caching
     ```
     $ dnf install redis
     ```
+  * Make sure use VERY STRONG PASSWORD
+    ```
+    $ nano /etc/redis.conf
+    
+    requirepass <SUPER STRONG 128 RANDOM CHARS>
+    ```
+
 # Permission  
   By default, SELinux does not allow Apache to make socket connections. To solve it, should run the following command first: 
   ```
