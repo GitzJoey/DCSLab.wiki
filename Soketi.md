@@ -1,0 +1,1 @@
+Soketi is your simple, fast, and resilient open-source WebSockets server. Soketi can be used as pusher.com alternatives.
