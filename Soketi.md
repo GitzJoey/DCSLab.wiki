@@ -15,4 +15,8 @@ Soketi is your simple, fast, and resilient open-source WebSockets server. Soketi
     DEFAULT_APP_ID=dcslab
     DEFAULT_APP_KEY=dcslab-key
     DEFAULT_APP_SECRET=dcslab-secret
+
+    Enable Metrics
+    METRICS_ENABLED=1
+    
     ```
