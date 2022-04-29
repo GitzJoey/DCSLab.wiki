@@ -17,7 +17,6 @@ MinIO offers high-performance, S3 compatible object storage. Native to Kubernete
     Environment variables
     MINIO_ROOT_USER=<root>
     MINIO_ROOT_PASSWORD=<password>
-    
     ```
   * Management
     ```
