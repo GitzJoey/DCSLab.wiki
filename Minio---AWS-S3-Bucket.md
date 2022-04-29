@@ -14,6 +14,11 @@ MinIO offers high-performance, S3 compatible object storage. Native to Kubernete
     9000:9000
     9001:9001
 
+    Volumes
+    host : /mnt/minio
+    path : /data
+    SELinux : Shared
+
     Environment variables
     MINIO_ROOT_USER=<root>
     MINIO_ROOT_PASSWORD=<password>
