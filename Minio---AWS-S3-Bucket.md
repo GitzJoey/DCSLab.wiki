@@ -24,4 +24,7 @@ MinIO offers high-performance, S3 compatible object storage. Native to Kubernete
   * Management
     ```
     http://<ip-address>:9001
+    
+    1. Set region to ~~ap-southeast-1~~ 
+    2. Create bucket
     ```
