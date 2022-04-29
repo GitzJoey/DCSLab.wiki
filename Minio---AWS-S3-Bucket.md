@@ -17,8 +17,6 @@ MinIO offers high-performance, S3 compatible object storage. Native to Kubernete
     Environment variables
     MINIO_ROOT_USER=<root>
     MINIO_ROOT_PASSWORD=<password>
-    MINIO_ACCESS_KEY=<random key>
-    MINIO_SECRET_KEY=<more random and secret key>
     
     ```
   * Management
@@ -27,4 +25,11 @@ MinIO offers high-performance, S3 compatible object storage. Native to Kubernete
     
     1. Set region to ap-southeast-1
     2. Create bucket
+    ```
+  * Laravel Env
+    ```
+    AWS_ACCESS_KEY_ID=<MINIO_ROOT_USER>
+    AWS_SECRET_ACCESS_KEY=<MINIO_ROOT_PASSWORD>
+    AWS_DEFAULT_REGION=ap-southeast-1
+    AWS_BUCKET=<Bucket name>
     ```
