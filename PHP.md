@@ -29,3 +29,11 @@ Recommended to use a stable version.
     $ dnf module reset php
     $ dnf module enable php:remi-8.1
     ```
+# XDEBUG Config
+  ```
+  add in php.ini
+  
+  [xdebug]
+  xdebug.mode=debug
+  xdebug.start_with_request=trigger
+  ```
