@@ -44,11 +44,11 @@ Here is our backend workflow...
   * copy .env.example .env
   * Fill connection string in .env
   * Fill connection redis in .env
+  * Fill connection pusher in .env
   * Open terminal on your VSCode and run this line per line :  
     ```
     composer install
     php artisan app:install
-    php run watch
     php artisan serve
     ```
   * Fill your default login credentical
