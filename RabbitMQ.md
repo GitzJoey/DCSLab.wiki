@@ -1,6 +1,6 @@
-RabbitMQ is the most widely deployed open source message broker.
-RabbitMQ is lightweight and easy to deploy on premises and in the cloud. It supports multiple messaging protocols.
-RabbitMQ can be deployed in distributed and federated configurations to meet high-scale, high-availability requirements. 
+RabbitMQ is the most widely deployed open source message broker.  
+RabbitMQ is lightweight and easy to deploy on premises and in the cloud. It supports multiple messaging protocols.  
+RabbitMQ can be deployed in distributed and federated configurations to meet high-scale, high-availability requirements.   
 
 # Docker/PodMan Installation
   * Repo
