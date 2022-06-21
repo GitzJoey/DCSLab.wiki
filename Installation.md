@@ -53,3 +53,39 @@ Here is our backend workflow...
     ```
   * Fill your default login credentical
   * Open [http://localhost:8000/login](http://localhost:8000/login) on your browser and login with your credentical u have created (we recommend use Firefox for better experience)
+
+# How do we get started
+
+Creating Business :
+01.01. Create file migration in migration
+01.02. Create file migration in migration/testdb
+01.03. Create model
+
+Creating Seeder :
+02.01. Create factory
+02.02. Create table seeder
+02.03. Test the seeder make sure it works
+
+Creating Service :
+03.01. Create service impl
+03.02. Create service
+03.03. Register servicenya in AppServiceProvider
+03.04. Create service test
+03.05. Test CRUD make sure it works
+
+Creating Controller :
+04.01. Create Policy
+04.02. Update AuthServiceProvider
+04.03. Create Request
+04.05. Create Resource
+04.05. Create Controller
+04.06. Insert to API.php
+04.07. Create API Test, the content is adjusted (estimates the probability that may occur)
+04.08. Test that make sure it works
+
+Creating Front End :
+05.01. Insert translate which we want to add in midone/id.json
+05.02. Insert translate which we want to add in midone/en.json
+05.03. Update dashboard service impl
+05.04. Create vue file
+05.05. Update Router
