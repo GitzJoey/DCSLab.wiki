@@ -74,8 +74,6 @@ Creating Service :
 03.05. Test CRUD make sure it works
 
 Creating Controller :
-Make controller, request, policy, resource
-
 04.01. Make Controller
 04.02. Make Request
 04.03. Make Policy
