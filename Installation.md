@@ -77,7 +77,7 @@ Creating Controller :
 04.01. Make Controller
 04.02. Make Request
 04.03. Make Policy
-04.05. Make Resource
+04.04. Make Resource
 04.05. Update AuthServiceProvider
 04.06. Insert to API.php
 04.07. Create API Test, the content is adjusted (estimates the probability that may occur)
