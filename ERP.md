@@ -2,4 +2,3 @@ Enterprise resource planning (ERP) is the integrated management of main business
 
 # Modules  
 ![erp](https://user-images.githubusercontent.com/80502098/174743330-2bd7fce6-1fb9-4fd3-b94e-b1fbdb74fd05.png)
-
