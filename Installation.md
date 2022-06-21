@@ -67,18 +67,20 @@ Creating Seeder :
 02.03. Test the seeder make sure it works
 
 Creating Service :
-03.01. Create service impl
-03.02. Create service
-03.03. Register servicenya in AppServiceProvider
+03.01. Create service
+03.02. Create service impl
+03.03. Register service in AppServiceProvider
 03.04. Create service test
 03.05. Test CRUD make sure it works
 
 Creating Controller :
-04.01. Create Policy
-04.02. Update AuthServiceProvider
-04.03. Create Request
-04.05. Create Resource
-04.05. Create Controller
+Make controller, request, policy, resource
+
+04.01. Make Controller
+04.02. Make Request
+04.03. Make Policy
+04.05. Make Resource
+04.05. Update AuthServiceProvider
 04.06. Insert to API.php
 04.07. Create API Test, the content is adjusted (estimates the probability that may occur)
 04.08. Test that make sure it works
