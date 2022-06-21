@@ -84,8 +84,8 @@ Creating Controller :
 04.08. Test that make sure it works
 
 Creating Front End :
-05.01. Insert translate which we want to add in midone/id.json
-05.02. Insert translate which we want to add in midone/en.json
+05.01. Insert translate which we want to add in id.json
+05.02. Insert translate which we want to add in en.json
 05.03. Update dashboard service impl
 05.04. Create vue file
 05.05. Update Router
