@@ -56,7 +56,7 @@ Here is our backend workflow...
 
 # How do we get started
 ```
-Creating Business :
+Creating Database Business :
 01.01. Create file migration in migration
 01.02. Create file migration in migration/testdb
 01.03. Create model
