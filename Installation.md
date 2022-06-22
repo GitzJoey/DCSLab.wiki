@@ -77,11 +77,10 @@ Creating Controller :
 04.01. Make Controller
 04.02. Make Request
 04.03. Make Policy
-04.04. Update AuthServiceProvider
-04.05. Make Resource
-04.06. Insert to API.php
-04.07. Create API Test, the content is adjusted (estimates the probability that may occur)
-04.08. Test that make sure it works
+04.04. Make Resource
+04.05. Insert to API.php
+04.06. Create API Test, the content is adjusted (estimates the probability that may occur)
+04.07. Test that make sure it works
 
 Creating Front End :
 05.01. Insert translate which we want to add in id.json
