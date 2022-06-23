@@ -74,10 +74,10 @@ Creating Service :
 03.05. Test CRUD make sure it works
 
 Creating Controller :
-04.01. Make Controller
+04.01. Make Resource
 04.02. Make Request
 04.03. Make Policy
-04.04. Make Resource
+04.04. Make Controller
 04.05. Insert to API.php
 04.06. Create API Test, the content is adjusted (estimates the probability that may occur)
 04.07. Test that make sure it works
