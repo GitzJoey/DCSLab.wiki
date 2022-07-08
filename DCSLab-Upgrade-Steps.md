@@ -38,7 +38,31 @@ Steps when major changes (either Laravel or Vue) happen.
             "Tests\\Feature\\API\\": "tests/Feature/API/"
         }
      ```
-  3.
+  3. Update README.md
+  4. Install Breeze
+     ```
+     php artisan breeze:install api
+     ```
+  5. Install Cmgmyr\Messenger
+     ```
+     php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
+     
+     ```
+  6. Install Intervention\Image
+     ```
+     php artisan vendor:publish --provider="Intervention\Image\ImageServiceProviderLaravelRecent"
+     ```
+  7. Install Laratrust
+     ```
+     php artisan vendor:publish --tag="laratrust"
+
+     php artisan laratrust:setup 
+     ```
+  8. Install ActivityLog
+     ```
+     php artisan vendor:publish --provider="Spatie\Activitylog\ActivitylogServiceProvider"
+     ```
+
 # Web (Vue)
   1. Clone & initial commit
   2. Update __package.json__
