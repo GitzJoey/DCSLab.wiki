@@ -115,4 +115,4 @@ Steps when major changes (either Laravel or Vue) happen.
 
     npm install @left4code/tw-starter @vee-validate/i18n @vee-validate/rules dayjs laravel-echo litepicker lucide-vue-next pinia pusher-js simplebar tippy.js toastify-js tom-select@^1.7.5 vee-validate vue-i18n vue-router vue-router-multiguard ziggy-js
     ```
-  * Update __package.json__
+  * Update README.md
