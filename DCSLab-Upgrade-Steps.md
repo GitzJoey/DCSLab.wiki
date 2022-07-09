@@ -65,6 +65,26 @@ Steps when major changes (either Laravel or Vue) happen.
        php artisan vendor:publish --provider="Vinkla\Hashids\HashidsServiceProvider"
     ```
   * Copy Sources
+    ```
+    1. database
+       a. factories
+       b. migrations
+       c. seeders
+    2. lang
+    3. stubs
+    4. app
+       a. Actions
+       b. Console/Commands
+       c. Enums
+       d. Events
+       e. Http [Controllers, Requests, Resources]
+       f. Listeners
+       g. Models
+       h. Policies
+       i. Rules
+       j. Services
+       k. Traits
+    ```
   * Config
     ```
     1. app.php
