@@ -144,9 +144,7 @@ Steps when major changes (either Laravel or Vue) happen.
             'length' => 12,
        ```
     5. laratrust_seeder.php
-
-
-
+       Copy over.
     6. logging.php
        ```
         'cachehits' => [
@@ -161,6 +159,8 @@ Steps when major changes (either Laravel or Vue) happen.
             'level' => 'info',
         ],
        ```
+    7. dcslab.php
+       Copy over.
     ```
   * Update after copy sources
     ```
