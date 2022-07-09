@@ -148,9 +148,19 @@ Steps when major changes (either Laravel or Vue) happen.
 
 
     6. logging.php
+       ```
+        'cachehits' => [
+            'driver' => 'single',
+            'path' => storage_path('logs/cachehits.log'),
+            'level' => 'info',
+        ],
 
-
-
+        'perfs' => [
+            'driver' => 'single',
+            'path' => storage_path('logs/performances.log'),
+            'level' => 'info',
+        ],
+       ```
     ```
   * Update after copy sources
     ```
