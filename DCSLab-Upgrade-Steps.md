@@ -86,7 +86,6 @@ Steps when major changes (either Laravel or Vue) happen.
        k. Traits
     ```
   * Config
-    ```
     1. app.php
        ```
        a. Enable App\Providers\BroadcastServiceProvider::class,
@@ -144,7 +143,9 @@ Steps when major changes (either Laravel or Vue) happen.
             'length' => 12,
        ```
     5. laratrust_seeder.php
+       ```
        Copy over.
+       ```
     6. logging.php
        ```
         'cachehits' => [
@@ -160,22 +161,14 @@ Steps when major changes (either Laravel or Vue) happen.
         ],
        ```
     7. dcslab.php
+       ```
        Copy over.
-    ```
+       ```
   * Update after copy sources
     ```
     1. Kernel.php
-   
-
-
     2. AppServiceProvider.php
-
-
-
     3. EventServiceProvider.php
-
-
-
     ```
 
 # Web (Vue)
