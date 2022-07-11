@@ -186,3 +186,21 @@ Steps when major changes (either Laravel or Vue) happen.
     npm install @left4code/tw-starter @vee-validate/i18n @vee-validate/rules dayjs laravel-echo litepicker lucide-vue-next pinia pusher-js simplebar tippy.js toastify-js tom-select@^1.7.5 vee-validate vue-i18n vue-router vue-router-multiguard ziggy-js
     ```
   * Update README.md
+  * Create env file
+    ```
+    .env.example & .env.production
+
+    VITE_APP_NAME=DCSLab
+
+    VITE_BROADCAST_DRIVER=
+
+    VITE_PUSHER_APP_KEY=
+    VITE_PUSHER_HOST=
+    VITE_PUSHER_PORT=443
+    VITE_PUSHER_SCHEME=https
+    VITE_PUSHER_APP_CLUSTER=ap1
+
+    VITE_SOKETI_HOST=
+    VITE_SOKETI_PORT=
+    VITE_SOKETI_APP_KEY=    
+    ```
