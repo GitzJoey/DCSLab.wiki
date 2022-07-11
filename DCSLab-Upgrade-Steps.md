@@ -3,6 +3,10 @@ Steps when major changes (either Laravel or Vue) happen.
 # Root (DCSLab) folder
   * Create __README.md__ and update the contents
   * Create __CHANGELOG.md__ and update the contents
+  * Create .gitignore
+    ```
+    /.vscode
+    ```
   * Clone Laravel
     ```
     composer create-project laravel/laravel api
