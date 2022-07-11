@@ -197,3 +197,8 @@ Steps when major changes (either Laravel or Vue) happen.
     VITE_SOKETI_PORT=
     VITE_SOKETI_APP_KEY=    
     ```
+  * Add entry to .gitignore
+    ```
+    /.vscode
+    
+    ```
