@@ -200,5 +200,5 @@ Steps when major changes (either Laravel or Vue) happen.
   * Add entry to .gitignore
     ```
     /.vscode
-    
+    .env
     ```
