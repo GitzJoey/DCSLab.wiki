@@ -189,8 +189,6 @@ Steps when major changes (either Laravel or Vue) happen.
 
     VITE_APP_NAME=DCSLab
 
-    VITE_BROADCAST_DRIVER=
-
     VITE_PUSHER_APP_KEY=
     VITE_PUSHER_HOST=
     VITE_PUSHER_PORT=443
