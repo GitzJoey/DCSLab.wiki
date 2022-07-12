@@ -188,6 +188,7 @@ Steps when major changes (either Laravel or Vue) happen.
     .env.example & .env.production
 
     VITE_APP_NAME=DCSLab
+    VITE_BACKEND_URL=http://localhost:8000
 
     VITE_PUSHER_APP_KEY=
     VITE_PUSHER_HOST=
