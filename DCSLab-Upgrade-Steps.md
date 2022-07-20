@@ -173,6 +173,7 @@ Steps when major changes (either Laravel or Vue) happen.
     1. Kernel.php
     2. AppServiceProvider.php
     3. EventServiceProvider.php
+    4. routes/*
     ```
 
 # Web (Vue)
