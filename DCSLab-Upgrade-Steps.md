@@ -179,7 +179,7 @@ Steps when major changes (either Laravel or Vue) happen.
 # Web (Vue)
   * NPM Install
     ```
-    npm install --save-dev @pinia/testing @tailwindcss/forms @vitejs/plugin-vue @vue/test-utils autoprefixer axios c8 cssnano cypressjsdom lodash postcss postcss-advanced-variables postcss-import tailwindcss vite vitest
+    npm install --save-dev @pinia/testing @tailwindcss/forms @vitejs/plugin-vue @vue/test-utils autoprefixer axios c8 cssnano jsdom lodash postcss postcss-advanced-variables postcss-import tailwindcss vite vitest
 
     npm install @left4code/tw-starter @vee-validate/i18n @vee-validate/rules dayjs laravel-echo litepicker lucide-vue-next pinia pusher-js simplebar tippy.js toastify-js tom-select@^1.7.5 vee-validate vue-i18n vue-router vue-router-multiguard ziggy-js
     ```
