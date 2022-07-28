@@ -119,6 +119,9 @@ Steps when major changes (either Laravel or Vue) happen.
        ```
     3. database.php
        ```
+            'database' => database_path(env('DB_DATABASE', 'database.sqlite')),
+
+
         'mysql' => [
             'driver' => 'mysql',
             'url' => env('DATABASE_URL'),
