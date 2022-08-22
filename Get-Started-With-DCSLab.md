@@ -57,7 +57,7 @@ Here is our backend workflow...
 # How do we get started
 ```
 Creating Database Business :
-01.01. Create file migration in migration
+01.01. Create file migration
 01.02. Create model
 
 Creating Seeder :
