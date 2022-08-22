@@ -58,8 +58,7 @@ Here is our backend workflow...
 ```
 Creating Database Business :
 01.01. Create file migration in migration
-01.02. Create file migration in migration/testdb
-01.03. Create model
+01.02. Create model
 
 Creating Seeder :
 02.01. Create factory
