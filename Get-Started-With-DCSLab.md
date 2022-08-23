@@ -75,7 +75,8 @@ Creating Service :
 Creating Controller :
 04.01. Make Resource
 04.02. Make Request
-04.03. Make Policy
+04.03.01 Update laratrust_seeder *
+04.03.02 Make Policy
 04.04. Make Controller
 04.05. Insert to API.php (delete ziggy.js after insert something)
 04.06. Create API Test, the content is adjusted (estimates the probability that may occur)
