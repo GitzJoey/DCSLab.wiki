@@ -87,5 +87,6 @@ Creating Front End :
 05.02. Insert translate which we want to add in en.json
 05.03. Update dashboard service impl
 05.04. Create vue file
-05.05. Update Router
+05.05. Update Index.js
+05.06. Update Router
 ```
