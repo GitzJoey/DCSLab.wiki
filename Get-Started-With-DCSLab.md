@@ -1,7 +1,3 @@
-# Backend Workflow
-Here is our backend workflow...
-![Konsep MVC + Filenya](https://user-images.githubusercontent.com/80502098/158575616-314737ab-4299-4614-9eb3-3d86e32c1245.png)
-
 # Requirement (Windows)
   * Download & Install Git, Tortoise Git
   * Download & Extract PHP to C:/php (default)
