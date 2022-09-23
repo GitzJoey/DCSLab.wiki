@@ -5,7 +5,7 @@ This project is using version 10.6 or Latest
   * Adding a repo  
     ```
     $ curl -LsS -O https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
-    $ bash mariadb_repo_setup --mariadb-server-version=10.6
+    $ bash mariadb_repo_setup
     ```
     Check the repo, it will be added in `/etc/yum.repos.d/mariadb.repo`
   * Reset the repo  
