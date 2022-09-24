@@ -60,6 +60,7 @@ Creating Seeder :
 02.01. Create factory
 02.02. Create table seeder
 02.03. Test the seeder make sure it works
+02.03. Insert seeder into AppHelper
 
 Creating Service :
 03.01. Create service
