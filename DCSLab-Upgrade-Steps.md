@@ -17,7 +17,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
     √ Project name: ... web
     √ Select a framework: » vue
-    √ Select a variant: » vue
+    √ Select a variant: » JavaScript
     ```
 
 # API (Laravel)
