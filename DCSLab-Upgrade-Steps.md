@@ -53,7 +53,7 @@ Steps when major changes (either Laravel or Vue) happen.
   * Install Vendor
     ```
     1.
-       php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
+    php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
 
     2. 
        php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
