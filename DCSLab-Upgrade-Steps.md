@@ -100,6 +100,8 @@ Steps when major changes (either Laravel or Vue) happen.
        ```
        a. Enable App\Providers\BroadcastServiceProvider::class,
        b. Add
+          App\Providers\FortifyServiceProvider::class,
+
           Intervention\Image\ImageServiceProvider::class,
           Cmgmyr\Messenger\MessengerServiceProvider::class,
   
