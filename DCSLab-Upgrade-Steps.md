@@ -52,27 +52,27 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
   * Install Vendor
     ```
-    1.
+    1. Fortify
     php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
 
-    2. 
-       php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
+    2. Messenger
+    php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
      
-    3. 
-       php artisan vendor:publish --provider="Intervention\Image\ImageServiceProviderLaravelRecent"
+    3. Image
+    php artisan vendor:publish --provider="Intervention\Image\ImageServiceProviderLaravelRecent"
 
-    4.
-       php artisan vendor:publish --tag="laratrust"
-       php artisan vendor:publish --tag="laratrust-seeder"
+    4. Laratrust
+    php artisan vendor:publish --tag="laratrust"
+    php artisan vendor:publish --tag="laratrust-seeder"
 
-       php artisan laratrust:setup 
-       php artisan laratrust:seeder 
+    php artisan laratrust:setup 
+    php artisan laratrust:seeder 
 
-    5.
-       php artisan vendor:publish --provider="Spatie\Activitylog\ActivitylogServiceProvider"
+    5. ActivityLog
+    php artisan vendor:publish --provider="Spatie\Activitylog\ActivitylogServiceProvider"
  
-    6.
-       php artisan vendor:publish --provider="Vinkla\Hashids\HashidsServiceProvider"
+    6. Hashids
+    php artisan vendor:publish --provider="Vinkla\Hashids\HashidsServiceProvider"
     ```
   * Copy Sources
     ```
