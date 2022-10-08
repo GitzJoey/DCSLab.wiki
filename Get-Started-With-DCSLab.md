@@ -70,16 +70,16 @@ Creating Service :
 03.05. Test CRUD make sure it works
 
 Creating Controller :
-04.01.01 Make Rule ex. IsValid Rule
-04.01.02. Update validation_attributes
-04.02. Make Resource
-04.03. Make Request
-04.04. Update laratrust_seeder *
-04.05. Make Policy
-04.06. Make Controller
-04.07. Insert to API.php (delete ziggy.js after insert something)
-04.08. Create API Test, the content is adjusted (estimates the probability that may occur)
-04.09. Test that make sure it works
+04.01. Make Rule ex. IsValid Rule
+04.02. Update validation_attributes
+04.03. Make Resource
+04.04. Make Request
+04.05. Update laratrust_seeder *
+04.06. Make Policy
+04.07. Make Controller
+04.08. Insert to API.php (delete ziggy.js after insert something)
+04.09. Create API Test, the content is adjusted (estimates the probability that may occur)
+04.10. Test that make sure it works
 
 Creating Front End :
 05.01. Insert translate which we want to add in id.json
