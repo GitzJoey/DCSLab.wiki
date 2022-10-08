@@ -70,7 +70,8 @@ Creating Service :
 03.05. Test CRUD make sure it works
 
 Creating Controller :
-04.01. Make Rule ex. IsValid Rule
+04.01.01 Make Rule ex. IsValid Rule
+04.01.02. Update validation_attributes
 04.02. Make Resource
 04.03. Make Request
 04.04. Update laratrust_seeder *
