@@ -49,7 +49,9 @@
     php artisan app:install (api directory)
     ```
   * Fill your default login credentical
-  * Open [http://localhost:8000/login](http://localhost:8000/login) on your browser and login with your credentical u have created (we recommend use Firefox for better experience)
+  * Play serve (api directory)
+  * Play dev (web directory)
+  * Open [http://localhost:3000](http://localhost:3000) on your browser and login with your credentical u have created (we recommend use Firefox for better experience)
 
 # How do we get started
 ```
