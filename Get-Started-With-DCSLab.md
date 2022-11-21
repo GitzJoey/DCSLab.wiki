@@ -37,15 +37,16 @@
 # Installation
 
   * Pull DCSLab to your local machine
-  * copy .env.example .env
+  * copy .env.example .env (api directory)
+  * copy .env.example .env (web directory)
   * Fill connection string in .env
   * Fill connection redis in .env
   * Fill connection pusher in .env
   * Open terminal on your VSCode and run this line per line :  
     ```
-    composer install
-    php artisan app:install
-    php artisan serve
+    composer install (api directory)
+    npm install (web directory)
+    php artisan app:install (api directory)
     ```
   * Fill your default login credentical
   * Open [http://localhost:8000/login](http://localhost:8000/login) on your browser and login with your credentical u have created (we recommend use Firefox for better experience)
@@ -59,8 +60,8 @@ Creating Database Business :
 Creating Seeder :
 02.01. Create factory
 02.02. Create table seeder
-02.03. Test the seeder make sure it works
 02.03. Insert seeder into AppHelper
+02.04. Test the seeder make sure it works
 
 Creating Service :
 03.01. Create service
@@ -74,6 +75,7 @@ Creating Controller :
 04.02. Update validation_attributes
 04.03. Make Resource
 04.04. Make Request
+04.01. Update Rules.php
 04.05. Update laratrust_seeder *
 04.06. Make Policy
 04.07. Make Controller
