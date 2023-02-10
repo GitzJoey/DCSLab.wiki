@@ -23,7 +23,7 @@ Steps when major changes (either Laravel or Vue) happen.
 # API (Laravel)
   * Composer install
     ```
-    composer require laravel/fortify cmgmyr/messenger doctrine/dbal intervention/image league/flysystem-aws-s3-v3 predis/predis pusher/pusher-php-server santigarcor/laratrust spatie/laravel-activitylog tightenco/ziggy vinkla/hashids
+    composer require laravel/fortify cmgmyr/messenger doctrine/dbal intervention/image league/flysystem-aws-s3-v3 predis/predis pusher/pusher-php-server santigarcor/laratrust spatie/laravel-activitylog tightenco/ziggy
      ```
   * Update __composer.json__
     ```
