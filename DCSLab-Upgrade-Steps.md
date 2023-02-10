@@ -70,9 +70,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
     5. ActivityLog
     php artisan vendor:publish --provider="Spatie\Activitylog\ActivitylogServiceProvider"
- 
-    6. Hashids
-    php artisan vendor:publish --provider="Vinkla\Hashids\HashidsServiceProvider"
+
     ```
   * Copy Sources
     ```
