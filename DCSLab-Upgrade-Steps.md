@@ -188,9 +188,9 @@ Steps when major changes (either Laravel or Vue) happen.
 # Web (Vue)
   * NPM Install
     ```
-    npm install --save-dev tailwindcss tailwind-merge postcss-nesting postcss-import postcss-advanced-variables postcss lodash autoprefixer @tailwindcss/forms
+    npm install --save-dev path tailwindcss tailwind-merge postcss-nesting postcss-import postcss-advanced-variables postcss lodash autoprefixer @tailwindcss/forms
 
-    npm install --save-dev @types/flat @types/js-beautify @types/lodash @types/tabulator-tables @types/toastify-js
+    npm install --save-dev @types/flat @types/js-beautify @types/lodash @types/tabulator-tables @types/toastify-js @types/node
 
     npm install @headlessui/vue dayjs flat js-beautify litepicker lucide-vue-next pinia simplebar tabulator-tables tippy.js toastify-js tom-select vue-router vee-validate ziggy
     ```
