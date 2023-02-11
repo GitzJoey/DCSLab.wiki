@@ -192,7 +192,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
     npm install --save-dev @types/flat @types/js-beautify @types/lodash @types/tabulator-tables @types/toastify-js @types/node
 
-    npm install @headlessui/vue dayjs flat js-beautify litepicker lucide-vue-next pinia simplebar tabulator-tables tippy.js toastify-js tom-select vue-router vee-validate @vee-validate/i18n vue-i18n ziggy
+    npm install @headlessui/vue dayjs flat js-beautify litepicker lucide-vue-next pinia simplebar tabulator-tables tippy.js toastify-js tom-select vue-router vee-validate @vee-validate/i18n @vee-validate/rules vue-i18n ziggy
     ```
   * Update README.md
   * Create env file
