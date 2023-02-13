@@ -55,18 +55,18 @@ Steps when major changes (either Laravel or Vue) happen.
     1. Fortify
     php artisan vendor:publish --provider="Laravel\Fortify\FortifyServiceProvider"
 
-    2. Messenger
-    php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
-     
-    3. Image
-    php artisan vendor:publish --provider="Intervention\Image\ImageServiceProviderLaravelRecent"
-
-    4. Laratrust
+    2. Laratrust
     php artisan vendor:publish --tag="laratrust"
     php artisan vendor:publish --tag="laratrust-seeder"
 
     php artisan laratrust:setup 
     php artisan laratrust:seeder 
+
+    3. Messenger
+    php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
+     
+    4. Image
+    php artisan vendor:publish --provider="Intervention\Image\ImageServiceProviderLaravelRecent"
 
     5. ActivityLog
     php artisan vendor:publish --provider="Spatie\Activitylog\ActivitylogServiceProvider"
