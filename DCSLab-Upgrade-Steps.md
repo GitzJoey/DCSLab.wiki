@@ -36,7 +36,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
        "psr-4": {
            "Tests\\": "tests/",
-           "Tests\\Unit\\Service\\": "tests/Unit/Service/",
+           "Tests\\Unit\\Actions\\": "tests/Unit/Actions/",
            "Tests\\Feature\\API\\": "tests/Feature/API/"
        }
     ```
