@@ -138,6 +138,11 @@ Steps when major changes (either Laravel or Vue) happen.
        ```
     4. cors.php
        ```
+            'paths' => [
+                'api/*',
+                'sanctum/csrf-cookie',
+                'login'
+            ],
             'supports_credentials' => true,
        ```
     5. laratrust_seeder.php
