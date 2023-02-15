@@ -23,7 +23,7 @@ Steps when major changes (either Laravel or Vue) happen.
 # API (Laravel)
   * Composer install
     ```
-    composer require laravel/fortify cmgmyr/messenger doctrine/dbal intervention/image league/flysystem-aws-s3-v3 predis/predis pusher/pusher-php-server santigarcor/laratrust spatie/laravel-activitylog tightenco/ziggy
+    composer require laravel/fortify predis/predis pusher/pusher-php-server santigarcor/laratrust tightenco/ziggy
      ```
   * Update __composer.json__
     ```
@@ -62,15 +62,6 @@ Steps when major changes (either Laravel or Vue) happen.
     php artisan laratrust:setup 
     php artisan laratrust:seeder 
 
-    3. Messenger
-    php artisan vendor:publish --provider="Cmgmyr\Messenger\MessengerServiceProvider"
-     
-    4. Image
-    php artisan vendor:publish --provider="Intervention\Image\ImageServiceProviderLaravelRecent"
-
-    5. ActivityLog
-    php artisan vendor:publish --provider="Spatie\Activitylog\ActivitylogServiceProvider"
-
     ```
   * Copy Sources
     ```
@@ -99,13 +90,8 @@ Steps when major changes (either Laravel or Vue) happen.
        a. Enable App\Providers\BroadcastServiceProvider::class,
        b. Add
           App\Providers\FortifyServiceProvider::class,
-
-          Intervention\Image\ImageServiceProvider::class,
-          Cmgmyr\Messenger\MessengerServiceProvider::class,
   
           App\Providers\ResponseMacroServiceProvider::class,
-       c. Add
-          'Image' => Intervention\Image\Facades\Image::class,
        ```
     2. broadcasting.php
        ```         
@@ -150,10 +136,9 @@ Steps when major changes (either Laravel or Vue) happen.
             ]) + [PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false] : [],
         ],
        ```
-    4. hashids.php
+    4. cors.php
        ```
-            'salt' => env('APP_KEY'),
-            'length' => 12,
+            'supports_credentials' => true,
        ```
     5. laratrust_seeder.php
        ```
