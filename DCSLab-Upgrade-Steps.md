@@ -172,9 +172,11 @@ Steps when major changes (either Laravel or Vue) happen.
   * Update after copy sources
     ```
     1. Kernel.php
-    2. AppServiceProvider.php
-    3. EventServiceProvider.php
-    4. routes/*
+       a. Enable \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
+    2. EventServiceProvider.php
+    3. RedirectIfAuthenticated.php
+       a. Add if ($request->expectsJson()) return response()->json(['message' => 'Already authenticated.'], 200);
+
     ```
 
 # Web (Vue)
