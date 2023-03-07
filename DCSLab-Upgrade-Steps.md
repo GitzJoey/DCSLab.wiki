@@ -172,9 +172,10 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
     1. Kernel.php
        a. Enable \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
-    2. EventServiceProvider.php
-    3. RedirectIfAuthenticated.php
-       a. Add if ($request->expectsJson()) return response()->json(['message' => 'Already authenticated.'], 200);
+       b. Replace  
+          'guest' => \App\Http\Middleware\RedirectIfAuthenticatedJson::class,  
+           
+    2. EventServiceProvider.php       
 
     ```
 
