@@ -43,12 +43,11 @@ Steps when major changes (either Laravel or Vue) happen.
   * Update README.md
   * Remove Unused FrontEnd Files
     ```
-    1. package.json
-    2. vite.config.js
-    3. views/welcome.blade.php
+    1. vite.config.js
+    2. views/welcome.blade.php
        create .gitkeep file
-    4. remove resources/css folder
-    5. remove resources/js folder
+    3. remove resources/css folder
+    4. remove resources/js folder
     ```
   * Install Vendor
     ```
