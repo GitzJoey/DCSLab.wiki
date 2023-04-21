@@ -62,15 +62,14 @@ Creating Database Business :
 Creating Seeder :
 02.01. Create factory
 02.02. Create table seeder
-02.03. Insert seeder into AppHelper
+02.03. Insert seeder into AppHelper ##
 02.04. Test the seeder make sure it works
 
 Creating Service :
-03.01. Create service
-03.02. Create service impl
-03.03. Register service in AppServiceProvider
-03.04. Create service test
-03.05. Test CRUD make sure it works
+03.01. Create actions
+03.02. Register service in AppServiceProvider ##
+03.03. Create actions test
+03.04. Test CRUD make sure it works
 
 Creating Controller :
 04.01. Make Rule ex. IsValid Rule
