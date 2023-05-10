@@ -177,6 +177,8 @@ Steps when major changes (either Laravel or Vue) happen.
            
     2. EventServiceProvider.php       
 
+    3. AppServiceProvider.php
+       JsonResource::withoutWrapping();
     ```
 
 # Web (Vue)
