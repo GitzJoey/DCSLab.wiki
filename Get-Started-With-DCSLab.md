@@ -65,7 +65,7 @@ Creating Seeder :
 02.03. Insert seeder into AppHelper ##
 02.04. Test the seeder make sure it works
 
-Creating Service :
+Creating Actions :
 03.01. Create actions
 03.02. Register service in AppServiceProvider ##
 03.03. Create actions test
@@ -87,8 +87,10 @@ Creating Controller :
 Creating Front End :
 05.01. Insert translate which we want to add in id.json
 05.02. Insert translate which we want to add in en.json
-05.03. Update dashboard service impl
-05.04. Create vue file
-05.05. Update Index.js
-05.06. Update Router
+05.03. Create Type
+05.04. Create Service
+05.05. Update dashboard service impl
+05.06. Create vue file
+05.07. Update Index.js
+05.08. Update Router
 ```
