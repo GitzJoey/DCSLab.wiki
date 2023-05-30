@@ -61,6 +61,8 @@ Steps when major changes (either Laravel or Vue) happen.
     php artisan laratrust:setup 
     php artisan laratrust:seeder 
 
+    3. Lang
+    php artisan lang:publish
     ```
   * Copy Sources
     ```
