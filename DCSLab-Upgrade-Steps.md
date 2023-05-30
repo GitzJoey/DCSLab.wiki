@@ -191,6 +191,8 @@ Steps when major changes (either Laravel or Vue) happen.
 
     npm install --save-dev @types/flat @types/js-beautify @types/lodash @types/tabulator-tables @types/toastify-js @types/node @types/ziggy-js
 
+    npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin eslint-plugin-vue eslint-config-prettier eslint-plugin-prettier --save-dev
+
     npm install @headlessui/vue dayjs flat js-beautify litepicker lucide-vue-next pinia simplebar tabulator-tables tippy.js toastify-js tom-select vue-router vee-validate @vee-validate/i18n @vee-validate/rules vue-i18n ziggy-js axios
     ```
   * Update README.md
