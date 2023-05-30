@@ -24,7 +24,7 @@ Steps when major changes (either Laravel or Vue) happen.
 # API (Laravel)
   * Composer install
     ```
-    composer require laravel/fortify predis/predis pusher/pusher-php-server santigarcor/laratrust tightenco/ziggy
+    composer require laravel/fortify predis/predis pusher/pusher-php-server santigarcor/laratrust tightenco/ziggy vinkla/hashids
      ```
   * Update __composer.json__
     ```
