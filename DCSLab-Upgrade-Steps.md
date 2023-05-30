@@ -5,6 +5,7 @@ Steps when major changes (either Laravel or Vue) happen.
   * Create __CHANGELOG.md__ and update the contents
   * Create .gitignore
     ```
+    node_modules
     /.vscode
     ```
   * Clone Laravel
