@@ -20,6 +20,16 @@ Steps when major changes (either Laravel or Vue) happen.
     √ Select a framework: » vue
     √ Select a variant: » TypeScript
     ```
+  * Activating ESLint in the project
+    ```
+    create .vscode/settings.json
+
+    {
+       "eslint.workingDirectories": [
+            "./web"
+       ]
+    }
+    ```
 
 # API (Laravel)
   * Composer install
