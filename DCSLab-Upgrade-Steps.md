@@ -282,6 +282,7 @@ Steps when major changes (either Laravel or Vue) happen.
     src\axios
     src\lang
     src\services
+    src\validation
 
     src\types\enums
     src\types\resources
