@@ -242,7 +242,9 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
   * Remove unused folder
     ```
+    src\assets\images
     src\assets\json
+
     src\base-components\Chart
     src\base-components\Ckeditor
     src\base-components\Dropzone
