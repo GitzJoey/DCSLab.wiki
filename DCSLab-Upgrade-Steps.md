@@ -249,6 +249,7 @@ Steps when major changes (either Laravel or Vue) happen.
     src\assets\images
     src\assets\json
 
+    src\base-components\Calendar
     src\base-components\Chart
     src\base-components\Ckeditor
     src\base-components\Dropzone
