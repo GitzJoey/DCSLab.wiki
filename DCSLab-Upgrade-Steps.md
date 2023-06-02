@@ -229,6 +229,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
     3. Remove unused devDependencies packages
     "@types/dropzone"
+
     "@types/google.maps"
     "@types/js-beautify"
     "@types/leaflet"
