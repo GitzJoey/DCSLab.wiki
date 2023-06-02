@@ -195,6 +195,43 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
 
 # Web (Vue)
+  * Copy from Starter folder
+  * Update package.json
+    ```
+    1. Change Name
+    "name": "web",
+    
+    2. Remove unused dependencies packages
+    "@ckeditor/ckeditor5-build-classic"
+    "@ckeditor/ckeditor5-build-decoupled-document"
+    "@ckeditor/ckeditor5-build-inline"
+    "@fullcalendar/daygrid"
+    "@fullcalendar/interaction"
+    "@fullcalendar/list"
+    "@fullcalendar/timegrid"
+    "@fullcalendar/vue3"
+    "@googlemaps/js-api-loader"
+    "@googlemaps/markerclusterer"
+
+    "@vuelidate/core"
+    "@vuelidate/validators"
+    "chart.js"
+    "dropzone"
+    "highlight.js"
+    "leaflet"
+    "leaflet.markercluster"
+
+    "xlsx"
+    "zoom-vanilla.js"
+
+    3. Remove unused devDependencies packages
+    "@types/dropzone"
+    "@types/google.maps"
+    "@types/js-beautify"
+    "@types/leaflet"
+    "@types/leaflet.markercluster"
+
+    ```
   * NPM Install
     ```
     npm install --save-dev path tailwindcss tailwind-merge postcss-nesting postcss-import postcss-advanced-variables postcss lodash autoprefixer @tailwindcss/forms tailwind-merge
