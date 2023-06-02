@@ -216,8 +216,11 @@ Steps when major changes (either Laravel or Vue) happen.
     "@vuelidate/core"
     "@vuelidate/validators"
     "chart.js"
+
     "dropzone"
+
     "highlight.js"
+    "js-beautify"
     "leaflet"
     "leaflet.markercluster"
 
