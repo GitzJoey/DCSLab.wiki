@@ -268,6 +268,63 @@ Steps when major changes (either Laravel or Vue) happen.
 
     src\types\faker.ts
     ```
+  * Add/Copy New Folder/Files
+    ```
+    src\assets\css\customs
+
+    src\base-components\AlertPlaceholder
+    src\base-components\DataList
+    src\base-components\Form\FormLayout
+    src\base-components\LoadingOverlay
+    src\base-components\UserLocation
+
+    src\axios
+    src\lang
+    src\services
+
+    src\types\enums
+    src\types\resources
+    src\types\systems
+    ```
+  * Require To Update
+    1. app.css
+    ```
+    @import "simplebar/src/simplebar.css";
+    /* @import "dropzone/dist/dropzone.css"; */
+    @import "tabulator-tables/dist/css/tabulator.css";
+    @import "tom-select/dist/css/tom-select.css";
+    /* @import "zoom-vanilla.js/dist/zoom.css"; */
+    @import "toastify-js/src/toastify.css";
+    /* @import "highlight.js/styles/github.css"; */
+    @import "tippy.js/dist/tippy.css";
+    @import "tippy.js/themes/light.css";
+    @import "tippy.js/dist/svg-arrow.css";
+    @import "tippy.js/animations/shift-away.css";
+    /* @import "tiny-slider/dist/tiny-slider.css"; */
+    /* @import "leaflet/dist/leaflet.css"; */
+    /* @import "leaflet.markercluster/dist/MarkerCluster.css"; */
+    
+
+    @import "./components/_global.css";
+    @import "./components/_intro.css";
+    /* @import "./components/_zoom-in.css"; */
+    @import "./components/_image-fit.css";
+    @import "./components/_typing-dots.css";
+    @import "./components/_scrollbar-hidden.css";
+    @import "./components/_box.css";
+    /* @import "./components/_tiny-slider.css"; */
+    @import "./components/_tippy.css";
+    @import "./components/_toastify.css";
+    /* @import "./components/_zoom-vanilla.css"; */
+    @import "./components/_tom-select.css";
+    /* @import "./components/_ckeditor.css"; */
+    @import "./components/_litepicker.css";
+    /* @import "./components/_full-calendar.css"; */
+    @import "./components/_tabulator.css";
+
+
+    @import "./customs/_loading-overlay.css";
+    ```
   * Update README.md
   * Update index.html
   * Create env file
