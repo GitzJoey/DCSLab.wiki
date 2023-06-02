@@ -268,6 +268,7 @@ Steps when major changes (either Laravel or Vue) happen.
     src\stores\simple-menu.ts
     src\stores\top-menu.ts
 
+    src\types\ckeditor.d.ts
     ```
   * Add/Copy New Folder/Files
     ```
