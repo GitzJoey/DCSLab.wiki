@@ -326,8 +326,8 @@ Steps when major changes (either Laravel or Vue) happen.
        @import "./customs/_loading-overlay.css";
        ```
     2. Update src/utils/faker.ts
-  * Update README.md
-  * Update index.html
+    3. Update README.md
+    4. Update index.html
   * Create env file
     ```
     .env.example & .env.production
