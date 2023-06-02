@@ -240,6 +240,28 @@ Steps when major changes (either Laravel or Vue) happen.
 
     npm install vue-router vee-validate @vee-validate/i18n @vee-validate/rules vue-i18n ziggy-js axios
     ```
+  * Remove unused folder
+    ```
+    src\assets\json
+    src\base-components\Chart
+    src\base-components\Ckeditor
+    src\base-components\Dropzone
+    src\base-components\FileIcon
+    src\base-components\GoogleMapLoader
+    src\base-components\ImageZoom
+    src\base-components\LeafletMapLoader
+    src\base-components\Preview
+    src\base-components\Progress
+    src\base-components\TinySlider
+
+    src\layouts\SimpleMenu
+    src\layouts\TopMenu
+ 
+    src\stores\simple-menu.ts
+    src\stores\top-menu.ts
+
+    src\types\faker.ts
+    ```
   * Update README.md
   * Update index.html
   * Create env file
