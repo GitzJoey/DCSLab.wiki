@@ -260,13 +260,13 @@ Steps when major changes (either Laravel or Vue) happen.
     src\base-components\Progress
     src\base-components\TinySlider
 
-    src\layouts\SimpleMenu
+    src\layouts\SimpleMenu\Divider.vue
+    src\layouts\SimpleMenu\SimpleMenu.vue
     src\layouts\TopMenu
  
     src\stores\simple-menu.ts
     src\stores\top-menu.ts
 
-    src\types\faker.ts
     ```
   * Add/Copy New Folder/Files
     ```
@@ -325,7 +325,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
        @import "./customs/_loading-overlay.css";
        ```
-    2. Update TopBar.vue
+    2. Update src/utils/faker.ts
   * Update README.md
   * Update index.html
   * Create env file
