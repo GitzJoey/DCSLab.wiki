@@ -325,6 +325,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
        @import "./customs/_loading-overlay.css";
        ```
+    2. Update TopBar.vue
   * Update README.md
   * Update index.html
   * Create env file
