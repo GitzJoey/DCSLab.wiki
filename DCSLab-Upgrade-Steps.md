@@ -234,15 +234,14 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
   * NPM Install
     ```
-    npm install --save-dev path tailwindcss tailwind-merge postcss-nesting postcss-import postcss-advanced-variables postcss lodash autoprefixer @tailwindcss/forms tailwind-merge
+    npm install --save-dev path @types/ziggy-js
 
-    npm install --save-dev @types/flat @types/js-beautify @types/lodash @types/tabulator-tables @types/toastify-js @types/node @types/ziggy-js
+    npm install --save-dev eslint vue-eslint-parser @typescript-eslint/parser eslint-plugin-vue@next @typescript-eslint/eslint-plugin eslint-config-prettier
 
-    npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin eslint-plugin-vue eslint-config-prettier eslint-plugin-prettier
-
-    npm install @headlessui/vue dayjs flat js-beautify litepicker lucide-vue-next pinia simplebar tabulator-tables tippy.js toastify-js tom-select vue-router vee-validate @vee-validate/i18n @vee-validate/rules vue-i18n ziggy-js axios
+    npm install vue-router vee-validate @vee-validate/i18n @vee-validate/rules vue-i18n ziggy-js axios
     ```
   * Update README.md
+  * Update index.html
   * Create env file
     ```
     .env.example & .env.production
