@@ -34,7 +34,7 @@ Steps when major changes (either Laravel or Vue) happen.
 # API (Laravel)
   * Composer install
     ```
-    composer require laravel/fortify predis/predis pusher/pusher-php-server santigarcor/laratrust tightenco/ziggy vinkla/hashids
+    composer require laravel/fortify pusher/pusher-php-server santigarcor/laratrust tightenco/ziggy vinkla/hashids
      ```
   * Update __composer.json__
     ```
@@ -238,7 +238,7 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
   * NPM Install
     ```
-    npm install --save-dev path @types/ziggy-js
+    npm install --save-dev path @types/ziggy-js @types/node
 
     npm install --save-dev eslint vue-eslint-parser @typescript-eslint/parser eslint-plugin-vue@next @typescript-eslint/eslint-plugin eslint-config-prettier
 
