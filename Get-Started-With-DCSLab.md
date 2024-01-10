@@ -54,7 +54,7 @@
   * Fill your default login credentical
   * Play serve (api directory)
   * Play dev (web directory)
-  * Open [http://localhost:3000](http://localhost:3000) on your browser and login with your credentical u have created (we recommend use Firefox for better experience)
+  * Open [http://localhost:3000](http://localhost:5173) on your browser and login with your credentical u have created (we recommend use Firefox for better experience)
 
 # How do we get started
 ```
