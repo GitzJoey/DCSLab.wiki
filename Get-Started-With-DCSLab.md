@@ -37,16 +37,19 @@
 # Installation
 
   * Pull DCSLab to your local machine
-  * copy .env.example .env (api directory)
-  * copy .env.example .env (web directory)
-  * Fill connection string in .env
-  * Fill connection redis in .env
-  * Fill connection pusher in .env
-  * Open terminal on your VSCode and run this line per line :  
+  * run command (web directory):  
     ```
-    composer install (api directory)
+    npm install     
+    ```
+  * copy .env.example .env (api + web directory)
+  * Fill connection string, redis, pusher in .env (api)
+  * Fill pusher in .env (web)
+  * run command :  
+    ```
     npm install (web directory)
-    php artisan app:install (api directory)
+    php artisan migrate --seed
+    php artisan app:user create
+    php artisan app:seed
     ```
   * Fill your default login credentical
   * Play serve (api directory)
