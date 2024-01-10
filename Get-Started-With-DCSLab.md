@@ -44,7 +44,7 @@
   * copy .env.example .env (api + web directory)
   * Fill connection string, redis, pusher in .env (api)
   * Fill pusher in .env (web)
-  * run command :  
+  * run command (api directory) :  
     ```
     npm install (web directory)
     php artisan migrate --seed
