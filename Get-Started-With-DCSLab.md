@@ -50,7 +50,7 @@
   * Fill pusher in .env (web)
   * run command (api directory) :  
     ```
-    php artisan migrate --seed
+    php artisan migrate:fresh --seed
     php artisan app:user create
     php artisan app:seed
     ```
