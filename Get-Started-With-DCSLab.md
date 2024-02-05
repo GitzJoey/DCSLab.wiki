@@ -53,6 +53,7 @@
     php artisan migrate:fresh --seed
     php artisan app:user create
     php artisan app:seed
+    php artisan key:generate
     ```
   * Fill your default login credentical
   * Play serve (api directory)
