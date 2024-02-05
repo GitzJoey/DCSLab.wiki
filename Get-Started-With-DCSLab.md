@@ -37,6 +37,10 @@
 # Installation
 
   * Pull DCSLab to your local machine
+  * run command (api directory):  
+    ```
+    composer install
+    ```
   * run command (web directory):  
     ```
     npm install     
@@ -46,7 +50,6 @@
   * Fill pusher in .env (web)
   * run command (api directory) :  
     ```
-    npm install (web directory)
     php artisan migrate --seed
     php artisan app:user create
     php artisan app:seed
