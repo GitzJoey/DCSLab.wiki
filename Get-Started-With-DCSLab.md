@@ -69,12 +69,10 @@ Creating Database Business :
 Creating Seeder :
 02.01. Create factory
 02.02. Create table seeder
-02.03. Insert seeder into AppHelper ##
 02.04. Test the seeder make sure it works
 
 Creating Actions :
 03.01. Create actions
-03.02. Register service in AppServiceProvider ##
 03.03. Create actions test
 03.04. Test CRUD make sure it works
 
@@ -83,21 +81,27 @@ Creating Controller :
 04.02. Update validation_attributes
 04.03. Make Resource
 04.04. Make Request
-04.01. Update Rules.php
-04.05. Update laratrust_seeder *
-04.06. Make Policy
-04.07. Make Controller
-04.08. Insert to API.php (delete ziggy.js after insert something)
-04.09. Create API Test, the content is adjusted (estimates the probability that may occur)
-04.10. Test that make sure it works
+04.05. Update Rules.php
+04.06. Update laratrust_seeder *
+04.07. Make Policy
+04.08. Make Controller
+04.09. Insert to API.php
+04.10. Update DashboardActions.php
+04.11. Create API Test
+04.12. Test that make sure it works
 
 Creating Front End :
-05.01. Insert translate which we want to add in id.json
-05.02. Insert translate which we want to add in en.json
-05.03. Create Type
-05.04. Create Service
-05.05. Update dashboard service impl
-05.06. Create vue file
-05.07. Update Index.js
-05.08. Update Router
+05.01. Create en\views\filename.json
+05.02. Create id\views\filename.json
+05.03. Update en\components\menu.json
+05.04. Update id\components\menu.json
+05.05. Create Model
+05.06. Create Service
+05.07. Create File ___Create.vue
+05.08. Create File ___Edit.vue
+05.09. Create File ___Index.vue
+05.10. Create File ___List.vue
+05.11. web\src\lang\messages.en.ts
+05.12. web\src\lang\messages.id.ts
+05.13. Update Routes.ts
 ```
