@@ -7,7 +7,7 @@ This projects is using Apache 2.4 or latest
 # Install apache/httpd
   * Install
     ```
-    $ dnf install httpd mod_ssl
+    $ dnf install httpd mod_ssl mod_rewrite
     ```
   * Additional 
 
@@ -65,10 +65,10 @@ This projects is using Apache 2.4 or latest
   vue.conf
   ```
   <VirtualHost *:80>
-      DocumentRoot "/home/dev/server/project/dist/"
-      ServerName vuejs.project.local	
+      DocumentRoot "/var/www/html/DCSLab/web/dist/"
+      ServerName dcslab.dev	
 
-      <Directory /home/dev/server/project/dist/>
+      <Directory /var/www/html/DCSLab/web/dist/>
           Options Indexes FollowSymLinks MultiViews
           AllowOverride all
     	  Require all granted
