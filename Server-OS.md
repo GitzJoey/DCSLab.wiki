@@ -1,7 +1,7 @@
 This project prefer to use Linux as Operating System, specifically RedHat flavored distros. 
 
 # Recommended  
-  Rocky Linux 9.3
+  Rocky Linux 9.3  
   [Download](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.3-x86_64-dvd.iso)
 
 # Optional  
