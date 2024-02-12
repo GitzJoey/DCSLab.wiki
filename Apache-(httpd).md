@@ -57,7 +57,7 @@ This projects is using Apache 2.4 or latest
        </Directory>
   </VirtualHost>
   ```
-# Hosting Vue in virtual host
+# Hosting vue in virtual host
   ```
   $ touch /etc/httpd/conf.d/vue.conf
   ```
