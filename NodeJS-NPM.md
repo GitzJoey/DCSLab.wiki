@@ -3,7 +3,7 @@
     ```
     $ dnf module list nodejs
     $ dnf module reset nodejs
-    $ dnf module enable nodejs:16
+    $ dnf module enable nodejs:20
     ```
   * Install
     ```
