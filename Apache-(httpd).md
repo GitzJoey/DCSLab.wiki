@@ -41,6 +41,10 @@ This projects is using Apache 2.4 or latest
     $ cd /var/www/html/DCSLab/web
     $ npm run build
     ```
+  * Allow db to connect through network
+    ```
+    $ sudo setsebool -P httpd_can_network_connect_db 1
+    ```
 # Hosting laravel in virtual host
   ```
   $ touch /etc/httpd/conf.d/laravel.conf
