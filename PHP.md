@@ -1,15 +1,15 @@
-This project is using PHP 8.0  
+This project is using PHP 8.2  
 Recommended to use a stable version.
 
 # Installation
   * Adding a Repo  
     ```
-    $ dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-8.rpm
+    $ dnf install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-9.rpm
     ```
-  * Reset and enable repo for PHP 8
+  * Reset and enable repo for PHP 8.2
     ```
     $ dnf module reset php
-    $ dnf module enable php:remi-8.0
+    $ dnf module enable php:remi-8.2
     ```
   * Install
     ```
@@ -27,7 +27,7 @@ Recommended to use a stable version.
   * Enable the repo
     ```
     $ dnf module reset php
-    $ dnf module enable php:remi-8.1
+    $ dnf module enable php:remi-8.2
     ```
 # XDEBUG Config
   ```
