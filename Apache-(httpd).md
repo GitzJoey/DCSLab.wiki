@@ -16,44 +16,74 @@ This projects is using Apache 2.4 or latest
     ```
     $ cd /var/www/html
     $ git clone http://github.com/GitzJoey/DCSLab.git DCSLab
-    $ composer install
+    $ cd /var/www/html/DCSLab
+    $ npm install
     ```
   * Setup .env file
     ```
-    $ cp .env.production .env
-    $ nano .env
+    $ nano /var/www/html/DCSLab/api/.env
+    $ nano /var/www/html/DCSLab/web/.env
     ```
-  * Run installation script
-    ```
-    $ php artisan app:install
-    ```
-  * Set shared folder to apache
+  * Set shared folder to apache for laravel
     ```
     $ chown -R apache:apache bootstrap/
     $ chown -R apache:apache storage/
     ```
-  * SELinux  
+  * SELinux for laravel
     By default SELinux is in enforcing mode, to allow apache to write content in storage folder  
     without sacrificing the whole SELinux
     ```
-    $ cd /var/www/html/DCSLab
+    $ cd /var/www/html/DCSLab/api
     $ chcon -R -t httpd_sys_rw_content_t storage/
     ```
-
+  * Build the web project
+    ```
+    $ cd /var/www/html/DCSLab/web
+    $ npm run build
+    ```
 # Hosting laravel in virtual host
   ```
-  $ touch /etc/httpd/conf.d/vhost.conf
+  $ touch /etc/httpd/conf.d/laravel.conf
   ```
   
-  vhost.conf
+  laravel.conf
   ```
   <VirtualHost *:80>
        ServerName dcslab.dev
-       DocumentRoot /var/www/html/DCSLab/public
+       DocumentRoot /var/www/html/DCSLab/api/public
 
-       <Directory /var/www/html/DCSLab>
+       <Directory /var/www/html/DCSLab/api>
               AllowOverride All
        </Directory>
+  </VirtualHost>
+  ```
+# Hosting Vue in virtual host
+  ```
+  $ touch /etc/httpd/conf.d/vue.conf
+  ```
+
+  vue.conf
+  ```
+  <VirtualHost *:80>
+      DocumentRoot "/home/dev/server/project/dist/"
+      ServerName vuejs.project.local	
+
+      <Directory /home/dev/server/project/dist/>
+          Options Indexes FollowSymLinks MultiViews
+          AllowOverride all
+    	  Require all granted
+          Order allow,deny
+    	  allow from all
+
+          <IfModule mod_rewrite.c>
+              RewriteEngine On
+              RewriteBase /
+              RewriteRule ^index\.html$ - [L]
+              RewriteCond %{REQUEST_FILENAME} !-f
+              RewriteCond %{REQUEST_FILENAME} !-d
+              RewriteRule . /index.html [L]
+          </IfModule>
+      </Directory>
   </VirtualHost>
   ```
 
