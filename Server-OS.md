@@ -1,14 +1,14 @@
 This project prefer to use Linux as Operating System, specifically RedHat flavored distros. 
 
 # Recommended  
-  Rocky Linux 8.5  
-  [Download](https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.5-x86_64-dvd1.iso)
+  Rocky Linux 9.3
+  [Download](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.3-x86_64-dvd.iso)
 
 # Optional  
   * Oracle Linux 8  
   For Oracle Cloud Infrastructure
   * CentOS Stream 8  
-  [Download](http://isoredirect.centos.org/centos/8/isos/x86_64/)
+  [Download](https://mirrors.centos.org/mirrorlist?path=/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-latest-x86_64-dvd1.iso&redirect=1&protocol=https)
 
 # Installation Step
   * Install Minimal No GUI (Recommended)  
