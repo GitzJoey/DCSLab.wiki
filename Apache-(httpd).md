@@ -35,8 +35,10 @@ This projects is using Apache 2.4 or latest
     ```
     $ cd /var/www/html/DCSLab/api
     $ chcon -R -t httpd_sys_rw_content_t storage/
+    ```
 
-    Allow httpd To Connect Through Network
+    Allow httpd To Connect Through Network (if unable to connect to db)
+    ```
     $ setsebool -P httpd_can_network_connect_db 1
     ```
   * Build the web project
