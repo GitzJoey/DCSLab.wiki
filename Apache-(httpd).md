@@ -35,15 +35,14 @@ This projects is using Apache 2.4 or latest
     ```
     $ cd /var/www/html/DCSLab/api
     $ chcon -R -t httpd_sys_rw_content_t storage/
+
+    Allow httpd To Connect Through Network
+    $ setsebool -P httpd_can_network_connect_db 1
     ```
   * Build the web project
     ```
     $ cd /var/www/html/DCSLab/web
     $ npm run build
-    ```
-  * Allow db to connect through network
-    ```
-    $ sudo setsebool -P httpd_can_network_connect_db 1
     ```
 # Hosting laravel in virtual host
   ```
