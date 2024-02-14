@@ -30,15 +30,17 @@ This projects is using Apache 2.4 or latest
     $ chown -R apache:apache storage/
     ```
   * SELinux for laravel
-    By default SELinux is in enforcing mode, to allow apache to write content in storage folder  
-    without sacrificing the whole SELinux
+    By default SELinux is in enforcing mode, need to allow certain setting to make it work without sacrificing the whole SELinux
+
+    Allow apache to write content in storage folder
     ```
     $ cd /var/www/html/DCSLab/api
     $ chcon -R -t httpd_sys_rw_content_t storage/
     ```
 
-    Allow httpd To Connect Through Network (if unable to connect to db)
+    Allow httpd to connect through network (if unable to connect to db)
     ```
+    $ cd /var/www/html/DCSLab/api
     $ setsebool -P httpd_can_network_connect_db 1
     ```
   * Build the web project
