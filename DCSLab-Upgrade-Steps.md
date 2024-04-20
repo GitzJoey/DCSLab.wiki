@@ -77,6 +77,9 @@ Steps when major changes (either Laravel or Vue) happen.
 
     4. CORS
     php artisan config:publish cors
+
+    5. Install Laravel as API
+    php artisan install:api
     ```
   * Copy Sources
     ```
@@ -156,10 +159,7 @@ Steps when major changes (either Laravel or Vue) happen.
        b. Replace  
           'guest' => \App\Http\Middleware\RedirectIfAuthenticatedJson::class,  
            
-    2. EventServiceProvider.php       
-
-    3. AppServiceProvider.php
-       JsonResource::withoutWrapping();
+    2. EventServiceProvider.php  
     ```
 
 # Web (Vue)
@@ -210,7 +210,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
     npm install --save-dev eslint vue-eslint-parser @typescript-eslint/parser eslint-plugin-vue@next @typescript-eslint/eslint-plugin eslint-config-prettier
 
-    npm install dotenv vue-router vue-i18n ziggy-js axios
+    npm install dotenv vue-i18n ziggy-js axios
     ```
   * Remove unused folder
     ```
