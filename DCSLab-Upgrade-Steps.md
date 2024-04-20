@@ -81,6 +81,11 @@ Steps when major changes (either Laravel or Vue) happen.
     5. Install Laravel as API
     php artisan install:api
     ```
+  * Register Providers
+    ```
+    1. Open bootstrap/providers.php
+       
+    ```
   * Copy Sources
     ```
     1. database
