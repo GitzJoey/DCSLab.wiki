@@ -74,6 +74,9 @@ Steps when major changes (either Laravel or Vue) happen.
 
     3. Lang
     php artisan lang:publish
+
+    4. CORS
+    php artisan config:publish cors
     ```
   * Copy Sources
     ```
@@ -99,65 +102,30 @@ Steps when major changes (either Laravel or Vue) happen.
   * Config
     1. app.php
        ```
-       a. Enable App\Providers\BroadcastServiceProvider::class,
-       b. Add
-          App\Providers\FortifyServiceProvider::class,
-  
-          App\Providers\ResponseMacroServiceProvider::class,
-       ```
-    2. broadcasting.php
-       ```         
-        'soketi' => [
-            'driver' => 'pusher',
-            'key' => env('SOKETI_APP_KEY', 'app-key'),
-            'secret' => env('SOKETI_APP_SECRET', 'app-secret'),
-            'app_id' => env('SOKETI_APP_ID', 'app-id'),
-            'options' => [
-                'host' => env('SOKETI_HOST', '127.0.0.1'),
-                'port' => env('SOKETI_PORT', 6001),
-                'scheme' => env('SOKETI_SCHEME', 'http'),
-                'encrypted' => true,
-                'useTLS' => env('SOKETI_SCHEME') === 'https',
-            ],
-        ],
-       ```
-    3. database.php
-       ```
-            'database' => database_path(env('DB_DATABASE', 'database.sqlite')),
 
-
-        'mysql' => [
-            'driver' => 'mysql',
-            'url' => env('DATABASE_URL'),
-            'host' => env('DB_HOST', '127.0.0.1'),
-            'port' => env('DB_PORT', '3306'),
-            'database' => env('DB_DATABASE', 'forge'),
-            'username' => env('DB_USERNAME', 'forge'),
-            'password' => env('DB_PASSWORD', ''),
-            'unix_socket' => env('DB_SOCKET', ''),
-            'charset' => 'utf8mb4',
-            'collation' => 'utf8mb4_unicode_ci',
-            'prefix' => '',
-            'prefix_indexes' => true,
-            'strict' => true,
-            'engine' => null,
-            'options' => extension_loaded('pdo_mysql') ? array_filter([
-                PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
-                PDO::MYSQL_ATTR_SSL_CERT => env('MYSQL_ATTR_SSL_CERT'),
-                PDO::MYSQL_ATTR_SSL_KEY => env('MYSQL_ATTR_SSL_KEY'),
-            ]) + [PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => false] : [],
-        ],
        ```
     4. cors.php
        ```
-            'paths' => [
-                'api/*',
-                'sanctum/csrf-cookie',
-                'login'
-            ],
+       'paths' => ['api/*',
+                   'sanctum/csrf-cookie',
+                   'register',
+                   'login',
+                   'logout',
+                   'forgot-password',
+                   'user/confirmed-password-status',
+                   'user/confirm-password',
+                   'user/two-factor-authentication',
+                   'user/confirmed-two-factor-authentication',
+                   'user/two-factor-qr-code',
+                   'user/two-factor-recovery-codes',
+                   'user/two-factor-secret-key',
+                   'two-factor-challenge',
+                  ],       ```
 
 
-            'supports_credentials' => true,
+       'exposed_headers' => ['precognition', 'precognition-success'],
+ 
+       'supports_credentials' => true,
        ```
     5. laratrust_seeder.php
        ```
@@ -238,7 +206,7 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
   * NPM Install
     ```
-    npm install --save-dev path @types/ziggy-js @types/node
+    npm install --save-dev path @types/node
 
     npm install --save-dev eslint vue-eslint-parser @typescript-eslint/parser eslint-plugin-vue@next @typescript-eslint/eslint-plugin eslint-config-prettier
 
