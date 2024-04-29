@@ -211,7 +211,7 @@ Steps when major changes (either Laravel or Vue) happen.
     ```
   * NPM Install
     ```
-    npm install --save-dev path @types/node
+    npm install --save-dev @types/node
 
     npm install --save-dev eslint vue-eslint-parser @typescript-eslint/parser eslint-plugin-vue@next @typescript-eslint/eslint-plugin eslint-config-prettier
 
