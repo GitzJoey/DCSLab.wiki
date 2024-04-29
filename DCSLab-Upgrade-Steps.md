@@ -215,7 +215,7 @@ Steps when major changes (either Laravel or Vue) happen.
 
     npm install --save-dev eslint vue-eslint-parser @typescript-eslint/parser eslint-plugin-vue@next @typescript-eslint/eslint-plugin eslint-config-prettier
 
-    npm install dotenv vue-i18n ziggy-js axios laravel-precognition-vue
+    npm install vue-i18n ziggy-js axios laravel-precognition-vue
     ```
   * Remove unused folder
     ```
