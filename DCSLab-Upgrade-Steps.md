@@ -160,12 +160,10 @@ Steps when major changes (either Laravel or Vue) happen.
   * Update after copy sources
     ```
     1. bootstrap/app.php
-       a. Add statefulapi
-          ```
-          $middleware->statefulApi();
-          ```
-       b. Replace  
-          'guest' => \App\Http\Middleware\RedirectIfAuthenticatedJson::class,  
+       $middleware->statefulApi();
+       $middleware->alias([
+           'guest' => RedirectIfAuthenticatedJson::class,
+       ]);
            
     2. EventServiceProvider.php  
     ```
