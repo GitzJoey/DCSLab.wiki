@@ -165,7 +165,11 @@ Steps when major changes (either Laravel or Vue) happen.
            'guest' => RedirectIfAuthenticatedJson::class,
        ]);
            
-    2. EventServiceProvider.php  
+    2. Providers/AppServiceProvider.php
+       Event::listen(
+           LoginEventListener::class,
+           LogoutEventListener::class,
+       );
     ```
 
 # Web (Vue)
