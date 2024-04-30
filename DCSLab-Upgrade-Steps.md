@@ -160,11 +160,9 @@ Steps when major changes (either Laravel or Vue) happen.
   * Update after copy sources
     ```
     1. bootstrap/app.php
-       a. Add \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
+       a. Add statefulapi
           ```
-          $middleware->append([
-             \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
-          ]);
+          $middleware->statefulApi();
           ```
        b. Replace  
           'guest' => \App\Http\Middleware\RedirectIfAuthenticatedJson::class,  
@@ -315,15 +313,6 @@ Steps when major changes (either Laravel or Vue) happen.
 
     VITE_APP_NAME=DCSLab
     VITE_BACKEND_URL=http://localhost:8000
-
-    VITE_PUSHER_APP_ID=
-    VITE_PUSHER_APP_KEY=
-    VITE_PUSHER_APP_SECRET=
-    VITE_PUSHER_APP_CLUSTER=ap1
-
-    VITE_SOKETI_HOST=
-    VITE_SOKETI_PORT=
-    VITE_SOKETI_APP_KEY=    
     ```
   * Add entry to .gitignore
     ```
