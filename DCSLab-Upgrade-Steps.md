@@ -159,8 +159,13 @@ Steps when major changes (either Laravel or Vue) happen.
        ```
   * Update after copy sources
     ```
-    1. Kernel.php
-       a. Enable \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
+    1. bootstrap/app.php
+       a. Add \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
+          ```
+          $middleware->append([
+             \Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::class,
+          ]);
+          ```
        b. Replace  
           'guest' => \App\Http\Middleware\RedirectIfAuthenticatedJson::class,  
            
