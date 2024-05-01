@@ -163,6 +163,7 @@ Steps when major changes (either Laravel or Vue) happen.
        $middleware->statefulApi();
        $middleware->alias([
            'guest' => RedirectIfAuthenticatedJson::class,
+           'validate.user' => ValidateUser::class
        ]);
            
     2. Providers/AppServiceProvider.php
